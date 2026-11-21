@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mustafa Nabil Abdelraheem — Data Scientist &amp; ML Engineer</title>
+<meta name="description" content="Data scientist and machine learning engineer in Cairo. Data cleaning, validated models, LLM systems and big data pipelines.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{
+--paper:#E6E9E3; --paper2:#DCE0D6; --ink:#131A16; --muted:#5A6A5F;
+--accent:#0E4F3C; --flag:#B8431A; --rule:rgba(19,26,22,.14);
+--measure:66ch;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+margin:0; background:var(--paper); color:var(--ink);
+font-family:"Source Serif 4",Georgia,serif; font-size:17px; line-height:1.62;
+-webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,.g{font-family:"Bricolage Grotesque",system-ui,sans-serif; font-weight:600; line-height:1.05; letter-spacing:-.02em}
+a{color:inherit}
+.wrap{max-width:1080px; margin:0 auto; padding:0 28px}
+.masthead{border-bottom:1px solid var(--rule)}
+.masthead .wrap{display:flex; flex-wrap:wrap; gap:14px 26px; align-items:baseline; padding-top:22px; padding-bottom:18px}
+.name{font-size:19px; font-weight:800; letter-spacing:-.01em}
+.nav{margin-left:auto; display:flex; gap:22px; font-size:15px}
+.nav a{text-decoration:none; color:var(--muted); border-bottom:1px solid transparent; padding-bottom:2px}
+.nav a:hover,.nav a:focus-visible{color:var(--ink); border-bottom-color:var(--accent)}
+.hero{padding:76px 0 64px; border-bottom:1px solid var(--rule)}
+.role{font-size:15px; color:var(--muted); margin:0 0 38px}
+.ledger{display:grid; grid-template-columns:1fr; gap:4px; margin:0 0 34px}
+.ledger-row{display:flex; align-items:baseline; gap:18px; flex-wrap:wrap; padding:10px 0; border-bottom:1px dashed var(--rule)}
+.ledger-row:last-child{border-bottom:0}
+.ledger-label{font-size:14px; color:var(--muted); min-width:260px; flex:0 0 auto}
+.fig{font-family:"Bricolage Grotesque",sans-serif; font-weight:800; letter-spacing:-.04em; font-variant-numeric:tabular-nums}
+.fig-small{font-size:clamp(30px,5vw,46px); color:var(--muted); text-decoration:line-through; text-decoration-thickness:2px; text-decoration-color:var(--flag)}
+.fig-big{font-size:clamp(46px,10.5vw,104px); color:var(--ink)}
+.fig-big em{font-style:normal; color:var(--flag)}
+h1{font-size:clamp(26px,3.4vw,36px); max-width:24ch; margin:0 0 22px; font-weight:600}
+.lede{max-width:var(--measure); font-size:19px; margin:0 0 30px}
+.links{display:flex; flex-wrap:wrap; gap:10px}
+.btn{display:inline-block; text-decoration:none; font-family:"Bricolage Grotesque",sans-serif; font-size:15px; padding:11px 20px; border:1px solid var(--ink); background:transparent}
+.btn:hover,.btn:focus-visible{background:var(--ink); color:var(--paper)}
+.btn-solid{background:var(--accent); border-color:var(--accent); color:var(--paper)}
+.btn-solid:hover,.btn-solid:focus-visible{background:var(--ink); border-color:var(--ink)}
+section{padding:66px 0; border-bottom:1px solid var(--rule)}
+.sec-head{display:flex; align-items:baseline; gap:16px; margin-bottom:38px}
+.sec-head h2{font-size:clamp(22px,2.6vw,28px); margin:0}
+.sec-head span{font-size:14px; color:var(--muted); margin-left:auto}
+.work{display:grid; gap:0}
+.item{display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:34px; padding:34px 0; border-top:1px solid var(--rule)}
+.item:first-child{border-top:0; padding-top:0}
+.item h3{font-size:21px; margin:0 0 10px}
+.item h3 a{text-decoration:none; border-bottom:2px solid var(--accent)}
+.item h3 a:hover,.item h3 a:focus-visible{color:var(--accent)}
+.item p{margin:0 0 14px; max-width:58ch}
+.stack{font-family:"Bricolage Grotesque",sans-serif; font-size:13.5px; color:var(--muted)}
+.metrics{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1px; background:var(--rule); border:1px solid var(--rule); align-self:start}
+.metric{background:var(--paper2); padding:14px 16px}
+.metric b{display:block; font-family:"Bricolage Grotesque",sans-serif; font-weight:800; font-size:23px; letter-spacing:-.03em; font-variant-numeric:tabular-nums}
+.metric span{display:block; font-size:12.5px; color:var(--muted); line-height:1.35; margin-top:3px}
+.live{font-size:13.5px; color:var(--accent); font-family:"Bricolage Grotesque",sans-serif}
+.caps{display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:30px}
+.caps h3{font-size:15px; margin:0 0 8px; color:var(--accent)}
+.caps p{margin:0; font-size:16px; color:var(--muted)}
+.bg-list{display:grid; gap:0; max-width:860px}
+.bg-row{display:grid; grid-template-columns:148px 1fr; gap:26px; padding:16px 0; border-top:1px solid var(--rule)}
+.bg-row:first-child{border-top:0}
+.bg-when{font-family:"Bricolage Grotesque",sans-serif; font-size:14px; color:var(--muted)}
+.bg-row strong{font-weight:600}
+.bg-row p{margin:4px 0 0; color:var(--muted); font-size:16px}
+.contact{padding:66px 0 84px; border-bottom:0}
+.contact p{max-width:var(--measure); font-size:19px}
+.mail{font-family:"Bricolage Grotesque",sans-serif; font-size:clamp(22px,4vw,40px); font-weight:600; text-decoration:none; border-bottom:3px solid var(--accent); display:inline-block; margin:8px 0 26px; word-break:break-all}
+.mail:hover,.mail:focus-visible{color:var(--accent)}
+footer{font-size:14px; color:var(--muted); padding:0 0 60px}
+:focus-visible{outline:2px solid var(--accent); outline-offset:3px}
+@media (max-width:820px){
+.item{grid-template-columns:1fr; gap:22px}
+.ledger-label{min-width:0; flex:1 0 100%}
+.bg-row{grid-template-columns:1fr; gap:2px}
+.nav{width:100%; margin-left:0; gap:18px}
+}
+@media (prefers-reduced-motion:no-preference){
+.reveal{opacity:0; transform:translateY(10px); animation:rise .7s cubic-bezier(.2,.7,.3,1) forwards}
+.reveal:nth-child(1){animation-delay:.05s}
+.reveal:nth-child(2){animation-delay:.18s}
+.reveal:nth-child(3){animation-delay:.31s}
+@keyframes rise{to{opacity:1; transform:none}}
+}
+</style>
+</head>
+<body>
+<header class="masthead">
+<div class="wrap">
+<div class="name g">Mustafa Nabil Abdelraheem</div>
+<nav class="nav">
+<a href="#work">Work</a>
+<a href="#capabilities">What I do</a>
+<a href="#background">Background</a>
+<a href="#contact">Contact</a>
+</nav>
+</div>
+</header>
+<main>
+<div class="hero">
+<div class="wrap">
+<p class="role">Data Scientist &amp; Machine Learning Engineer · Cairo, Egypt</p>
+<div class="ledger">
+<div class="ledger-row reveal">
+<span class="ledger-label">What the raw file reported missing</span>
+<span class="fig fig-small">30</span>
+</div>
+<div class="ledger-row reveal">
+<span class="ledger-label">What was actually missing</span>
+<span class="fig fig-big">1,233,<em>635</em></span>
+</div>
+</div>
+<div class="reveal">
+<h1>Most data problems do not look like problems until someone checks.</h1>
+<p class="lede">That gap came from one government dataset where every unknown value was stored as the number &minus;1 instead of a blank. I build the pipelines that catch things like that, the models that come after, and the interfaces people actually open.</p>
+<div class="links">
+<a class="btn btn-solid" href="#work">See the work</a>
+<a class="btn" href="https://github.com/Mustafa-elsherif">GitHub</a>
+<a class="btn" href="https://www.linkedin.com/in/mustafa-elsherif-77b74729a">LinkedIn</a>
+</div>
+</div>
+</div>
+</div>
+<section id="work">
+<div class="wrap">
+<div class="sec-head"><h2>Selected work</h2><span>Six projects, numbers as measured</span></div>
+<div class="work">
+<article class="item">
+<div>
+<h3><a href="https://github.com/Mustafa-elsherif/cet341-data-cleansing-preprocessing">Road casualty severity — cleaning pipeline and KSI model</a></h3>
+<p>Three raw government tables joined into one casualty-level dataset, with every transformation logged so the whole run reproduces. The cleaned data then predicts whether a casualty was killed or seriously injured, using only information available before the outcome is known.</p>
+<p class="stack">pandas · scikit-learn · Plotly · interactive dashboard</p>
+</div>
+<div class="metrics">
+<div class="metric"><b>389,132</b><span>casualty records analysed</span></div>
+<div class="metric"><b>5.37%</b><span>truly missing, reported as 0.0001%</span></div>
+<div class="metric"><b>22,168</b><span>&minus;1 values silently averaged into driver age</span></div>
+<div class="metric"><b>3 &rarr; 1</b><span>tables merged, every change logged</span></div>
+</div>
+</article>
+<article class="item">
+<div>
+<h3><a href="https://github.com/Mustafa-elsherif/kio-intent-router">KIO intent router — trained classifier vs zero-shot model</a></h3>
+<p>The same routing decision built twice and compared head to head: a cross-validated SVM against a zero-shot transformer returning a validated structured decision. The two disagree on seven held-out messages and the zero-shot model is right on all seven. The classifier is not broken — its learning curve is still climbing at 40 labelled examples, which is the finding worth reporting.</p>
+<p class="stack">transformers · scikit-learn · McNemar test · structured output</p>
+</div>
+<div class="metrics">
+<div class="metric"><b>0.950</b><span>macro F1, decision model</span></div>
+<div class="metric"><b>0.583</b><span>macro F1, trained classifier</span></div>
+<div class="metric"><b>p = 0.0156</b><span>exact McNemar, significant</span></div>
+<div class="metric"><b>0</b><span>labelled examples the winner needed</span></div>
+</div>
+</article>
+<article class="item">
+<div>
+<h3><a href="https://github.com/Mustafa-elsherif/HR-Analytics-AI-System-v2">HR analytics system — attrition risk on Spark</a></h3>
+<p>An end-to-end attrition pipeline built on Databricks: a Random Forest predicts who is likely to leave, K-Means groups the workforce, and a live dashboard turns both into five staffing recommendations a manager can act on without reading a notebook.</p>
+<p class="stack">Apache Spark · PySpark · Databricks · Streamlit</p>
+<p class="live"><a href="https://hr-analytics-ai-system.streamlit.app">Open the live dashboard</a></p>
+</div>
+<div class="metrics">
+<div class="metric"><b>88.98%</b><span>accuracy, F1 0.87</span></div>
+<div class="metric"><b>1,470 &times; 35</b><span>employees by features</span></div>
+<div class="metric"><b>194</b><span>high-risk employees flagged</span></div>
+<div class="metric"><b>13.2%</b><span>of the workforce</span></div>
+</div>
+</article>
+<article class="item">
+<div>
+<h3><a href="https://github.com/Mustafa-elsherif/dm-diamonds-analysis">Diamond pricing — full CRISP-DM cycle</a></h3>
+<p>Business understanding through to evaluation on 53,772 records: a pricing model, a segmentation of the market into four tiers, and anomaly detection that flags listings priced unlike anything else in their class.</p>
+<p class="stack">scikit-learn · XGBoost · Streamlit</p>
+<p class="live"><a href="https://dm-diamonds-analysis.streamlit.app">Open the live dashboard</a></p>
+</div>
+<div class="metrics">
+<div class="metric"><b>0.9858</b><span>R&sup2;, polynomial + ridge</span></div>
+<div class="metric"><b>53,772</b><span>records</span></div>
+<div class="metric"><b>4</b><span>market tiers, K-Means</span></div>
+<div class="metric"><b>538</b><span>anomalies, one-class SVM</span></div>
+</div>
+</article>
+<article class="item">
+<div>
+<h3><a href="https://github.com/Mustafa-elsherif/multilingual-health-qa">Multilingual health QA — five low-resource languages</a></h3>
+<p>A maternal and reproductive health question-answering system for languages most models are never trained on. Built for the Zindi and ITU AI/ML challenge, with per-language scoring so the weakest language is visible rather than hidden inside an average.</p>
+<p class="stack">PyTorch · Hugging Face · mT5 fine-tuning · Streamlit</p>
+</div>
+<div class="metrics">
+<div class="metric"><b>0.7215</b><span>ROUGE-L</span></div>
+<div class="metric"><b>29,815</b><span>training samples</span></div>
+<div class="metric"><b>5</b><span>low-resource languages</span></div>
+<div class="metric"><b>6</b><span>language-country configs</span></div>
+</div>
+</article>
+<article class="item">
+<div>
+<h3><a href="https://github.com/Mustafa-elsherif/pmsm-restart-estimation">Motor temperature after a monitoring restart</a></h3>
+<p>Estimating the rotor temperature of an electric motor when its earlier operating history is gone. The split is made at operating-profile level rather than row level, so no profile appears on both sides of the evaluation — which is the difference between a believable error figure and a flattering one.</p>
+<p class="stack">pandas · scikit-learn · time series</p>
+</div>
+<div class="metrics">
+<div class="metric"><b>1,330,816</b><span>sensor readings at 2 Hz</span></div>
+<div class="metric"><b>69</b><span>operating profiles</span></div>
+<div class="metric"><b>185 h</b><span>of recorded operation</span></div>
+<div class="metric"><b>0</b><span>profiles leaking across the split</span></div>
+</div>
+</article>
+</div>
+</div>
+</section>
+<section id="capabilities">
+<div class="wrap">
+<div class="sec-head"><h2>What I do</h2></div>
+<div class="caps">
+<div>
+<h3>Cleaning and preparation</h3>
+<p>Messy exports, mismatched tables, placeholder codes posing as values. You get a clean dataset and a log of every change made to it.</p>
+</div>
+<div>
+<h3>Analysis and dashboards</h3>
+<p>Exploratory analysis that answers a question, then a dashboard someone outside the team can open and read. Python, SQL, Plotly, Streamlit, Power BI.</p>
+</div>
+<div>
+<h3>Models that are tested properly</h3>
+<p>Classification, regression and time series with splits that do not leak and metrics chosen for the decision at hand. scikit-learn, XGBoost, PyTorch, TensorFlow.</p>
+</div>
+<div>
+<h3>Language models in production</h3>
+<p>Text classification, intent routing, retrieval-augmented systems and fine-tuned transformers, with structured outputs that are safe to pass downstream.</p>
+</div>
+<div>
+<h3>Data at scale</h3>
+<p>Pipelines on Spark, Hadoop, Kafka and Airflow when the data stops fitting on one machine.</p>
+</div>
+<div>
+<h3>Shipping it</h3>
+<p>Docker, Kubernetes and cloud deployment, so the model ends up somewhere people can use rather than in a notebook.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="background">
+<div class="wrap">
+<div class="sec-head"><h2>Background</h2></div>
+<div class="bg-list">
+<div class="bg-row">
+<div class="bg-when">2025 &ndash; present</div>
+<div><strong>Data Science &amp; AI Intern — EALB Bank</strong>
+<p>Credit scoring and risk models on financial data, plus the dashboards senior management reads them in.</p></div>
+</div>
+<div class="bg-row">
+<div class="bg-when">2026</div>
+<div><strong>Winner — NASA Space Apps Challenge</strong>
+<p>Crop-rotation decision support for Egyptian farmland built on NASA Earth observation data. My part was the Sentinel-2 and Landsat pipeline, run on Google Earth Engine.</p></div>
+</div>
+<div class="bg-row">
+<div class="bg-when">2026</div>
+<div><strong>Co-author — research paper on routing security</strong>
+<p>Robustness of deep reinforcement learning routing to telemetry poisoning in software-defined networks. Ten PPO agents, four threat models, an audit of thirteen prior works.</p></div>
+</div>
+<div class="bg-row">
+<div class="bg-when">2024 &ndash; 2026</div>
+<div><strong>National Telecommunication Institute</strong>
+<p>Big Data intern, graduate of the AI Ambassador Program, and the NTI &times; Huawei Egyptian Talent Academy Big Data track.</p></div>
+</div>
+<div class="bg-row">
+<div class="bg-when">2024 &ndash; 2027</div>
+<div><strong>B.Tech, Data Science &amp; AI — ElSewedy University of Technology</strong>
+<p>Dual-degree partnership with Amity University Dubai.</p></div>
+</div>
+<div class="bg-row">
+<div class="bg-when">Certified</div>
+<div><strong>DeepLearning.AI &amp; Stanford · AWS · UC Irvine · Anthropic</strong>
+<p>Supervised Machine Learning; Unsupervised Learning, Recommenders and Reinforcement Learning; AI For Everyone; IT and AWS Cloud; IoT and Embedded Systems; Claude 101. In progress: IBM Data Science Professional Certificate and the NLP Specialization.</p></div>
+</div>
+</div>
+</div>
+</section>
+<section class="contact" id="contact">
+<div class="wrap">
+<div class="sec-head"><h2>Working together</h2></div>
+<p>Send me the dataset and the question you need answered. I will tell you honestly whether the data can answer it, what it would take, and what you would get back.</p>
+<a class="mail" href="mailto:mustafaelsherif99@gmail.com">mustafaelsherif99@gmail.com</a>
+<div class="links">
+<a class="btn" href="https://github.com/Mustafa-elsherif">GitHub</a>
+<a class="btn" href="https://www.linkedin.com/in/mustafa-elsherif-77b74729a">LinkedIn</a>
+</div>
+</div>
+</section>
+</main>
+<footer><div class="wrap">Cairo, Egypt · Available for freelance and research collaboration</div></footer>
+</body>
+</html>

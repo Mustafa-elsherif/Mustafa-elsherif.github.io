@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mustafa Nabil Abdelraheem — Data Scientist &amp; ML Engineer</title>
-<meta name="description" content="Data scientist and machine learning engineer in Cairo. Data cleaning, validated models, LLM systems and big data pipelines.">
+<title>Mustafa Nabil Abdelraheem — AI &amp; Machine Learning Engineer</title>
+<meta name="description" content="AI and machine learning engineer in Cairo. LLM systems and agents, deep learning, NLP, computer vision, and the data platforms underneath them.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
@@ -35,12 +35,12 @@ a{color:inherit}
 .ledger{display:grid; grid-template-columns:1fr; gap:4px; margin:0 0 34px}
 .ledger-row{display:flex; align-items:baseline; gap:18px; flex-wrap:wrap; padding:10px 0; border-bottom:1px dashed var(--rule)}
 .ledger-row:last-child{border-bottom:0}
-.ledger-label{font-size:14px; color:var(--muted); min-width:260px; flex:0 0 auto}
+.ledger-label{font-size:14px; color:var(--muted); min-width:300px; flex:0 0 auto}
 .fig{font-family:"Bricolage Grotesque",sans-serif; font-weight:800; letter-spacing:-.04em; font-variant-numeric:tabular-nums}
 .fig-small{font-size:clamp(30px,5vw,46px); color:var(--muted); text-decoration:line-through; text-decoration-thickness:2px; text-decoration-color:var(--flag)}
 .fig-big{font-size:clamp(46px,10.5vw,104px); color:var(--ink)}
 .fig-big em{font-style:normal; color:var(--flag)}
-h1{font-size:clamp(26px,3.4vw,36px); max-width:24ch; margin:0 0 22px; font-weight:600}
+h1{font-size:clamp(26px,3.4vw,36px); max-width:26ch; margin:0 0 22px; font-weight:600}
 .lede{max-width:var(--measure); font-size:19px; margin:0 0 30px}
 .links{display:flex; flex-wrap:wrap; gap:10px}
 .btn{display:inline-block; text-decoration:none; font-family:"Bricolage Grotesque",sans-serif; font-size:15px; padding:11px 20px; border:1px solid var(--ink); background:transparent}
@@ -109,20 +109,20 @@ footer{font-size:14px; color:var(--muted); padding:0 0 60px}
 <main>
 <div class="hero">
 <div class="wrap">
-<p class="role">Data Scientist &amp; Machine Learning Engineer · Cairo, Egypt</p>
+<p class="role">AI &amp; Machine Learning Engineer · LLM systems, agents, deep learning · Cairo, Egypt</p>
 <div class="ledger">
 <div class="ledger-row reveal">
-<span class="ledger-label">What the raw file reported missing</span>
-<span class="fig fig-small">30</span>
+<span class="ledger-label">Classifier trained on 40 labelled examples</span>
+<span class="fig fig-small">0.583</span>
 </div>
 <div class="ledger-row reveal">
-<span class="ledger-label">What was actually missing</span>
-<span class="fig fig-big">1,233,<em>635</em></span>
+<span class="ledger-label">Zero-shot model, no training data at all</span>
+<span class="fig fig-big">0.9<em>50</em></span>
 </div>
 </div>
 <div class="reveal">
-<h1>Most data problems do not look like problems until someone checks.</h1>
-<p class="lede">That gap came from one government dataset where every unknown value was stored as the number &minus;1 instead of a blank. I build the pipelines that catch things like that, the models that come after, and the interfaces people actually open.</p>
+<h1>The hard part of AI engineering is knowing which model the problem actually needs.</h1>
+<p class="lede">Those are macro F1 scores from the same routing task, built twice and tested on the same messages. I build AI systems end to end — LLM and agent pipelines, fine-tuned transformers, deep learning models, and the data platforms underneath them — and I report the number that holds up, not the one that flatters.</p>
 <div class="links">
 <a class="btn btn-solid" href="#work">See the work</a>
 <a class="btn" href="https://github.com/Mustafa-elsherif">GitHub</a>
@@ -133,26 +133,13 @@ footer{font-size:14px; color:var(--muted); padding:0 0 60px}
 </div>
 <section id="work">
 <div class="wrap">
-<div class="sec-head"><h2>Selected work</h2><span>Six projects, numbers as measured</span></div>
+<div class="sec-head"><h2>Selected work</h2><span>Numbers as measured, not as hoped</span></div>
 <div class="work">
 <article class="item">
 <div>
-<h3><a href="https://github.com/Mustafa-elsherif/cet341-data-cleansing-preprocessing">Road casualty severity — cleaning pipeline and KSI model</a></h3>
-<p>Three raw government tables joined into one casualty-level dataset, with every transformation logged so the whole run reproduces. The cleaned data then predicts whether a casualty was killed or seriously injured, using only information available before the outcome is known.</p>
-<p class="stack">pandas · scikit-learn · Plotly · interactive dashboard</p>
-</div>
-<div class="metrics">
-<div class="metric"><b>389,132</b><span>casualty records analysed</span></div>
-<div class="metric"><b>5.37%</b><span>truly missing, reported as 0.0001%</span></div>
-<div class="metric"><b>22,168</b><span>&minus;1 values silently averaged into driver age</span></div>
-<div class="metric"><b>3 &rarr; 1</b><span>tables merged, every change logged</span></div>
-</div>
-</article>
-<article class="item">
-<div>
-<h3><a href="https://github.com/Mustafa-elsherif/kio-intent-router">KIO intent router — trained classifier vs zero-shot model</a></h3>
-<p>The same routing decision built twice and compared head to head: a cross-validated SVM against a zero-shot transformer returning a validated structured decision. The two disagree on seven held-out messages and the zero-shot model is right on all seven. The classifier is not broken — its learning curve is still climbing at 40 labelled examples, which is the finding worth reporting.</p>
-<p class="stack">transformers · scikit-learn · McNemar test · structured output</p>
+<h3><a href="https://github.com/Mustafa-elsherif/kio-intent-router">KIO intent router — the routing layer under a two-agent system</a></h3>
+<p>A customer-facing assistant with a support agent and a sales agent needs one decision before anything else happens: which agent gets the message. Route it wrong and retrieval searches the wrong knowledge base, so the answer cannot recover. I built that router twice — a cross-validated SVM against a zero-shot transformer returning a validated structured decision — and tested both on the same held-out messages. They disagree on seven; the zero-shot model is right on all seven.</p>
+<p class="stack">transformers · zero-shot classification · structured outputs · scikit-learn · McNemar test</p>
 </div>
 <div class="metrics">
 <div class="metric"><b>0.950</b><span>macro F1, decision model</span></div>
@@ -163,9 +150,22 @@ footer{font-size:14px; color:var(--muted); padding:0 0 60px}
 </article>
 <article class="item">
 <div>
-<h3><a href="https://github.com/Mustafa-elsherif/HR-Analytics-AI-System-v2">HR analytics system — attrition risk on Spark</a></h3>
-<p>An end-to-end attrition pipeline built on Databricks: a Random Forest predicts who is likely to leave, K-Means groups the workforce, and a live dashboard turns both into five staffing recommendations a manager can act on without reading a notebook.</p>
-<p class="stack">Apache Spark · PySpark · Databricks · Streamlit</p>
+<h3><a href="https://github.com/Mustafa-elsherif/multilingual-health-qa">Multilingual health QA — a fine-tuned transformer for five low-resource languages</a></h3>
+<p>Maternal and reproductive health question answering in African languages most models are never trained on. mT5-small fine-tuned across six language-country configurations, scored per language so the weakest one stays visible instead of disappearing into an average. Built for the Zindi and ITU AI/ML challenge.</p>
+<p class="stack">PyTorch · Hugging Face Transformers · mT5 fine-tuning · Streamlit</p>
+</div>
+<div class="metrics">
+<div class="metric"><b>0.7215</b><span>ROUGE-L</span></div>
+<div class="metric"><b>29,815</b><span>training samples</span></div>
+<div class="metric"><b>5</b><span>low-resource languages</span></div>
+<div class="metric"><b>6</b><span>language-country configs</span></div>
+</div>
+</article>
+<article class="item">
+<div>
+<h3><a href="https://github.com/Mustafa-elsherif/HR-Analytics-AI-System-v2">HR analytics system — machine learning on Spark, shipped as a dashboard</a></h3>
+<p>An end-to-end attrition pipeline on Databricks: a Random Forest predicts who is likely to leave, K-Means groups the workforce, and a live dashboard turns both into five staffing recommendations a manager can act on without opening a notebook.</p>
+<p class="stack">Apache Spark · PySpark · Databricks · scikit-learn · Streamlit</p>
 <p class="live"><a href="https://hr-analytics-ai-system.streamlit.app">Open the live dashboard</a></p>
 </div>
 <div class="metrics">
@@ -177,42 +177,55 @@ footer{font-size:14px; color:var(--muted); padding:0 0 60px}
 </article>
 <article class="item">
 <div>
-<h3><a href="https://github.com/Mustafa-elsherif/dm-diamonds-analysis">Diamond pricing — full CRISP-DM cycle</a></h3>
-<p>Business understanding through to evaluation on 53,772 records: a pricing model, a segmentation of the market into four tiers, and anomaly detection that flags listings priced unlike anything else in their class.</p>
-<p class="stack">scikit-learn · XGBoost · Streamlit</p>
+<h3><a href="https://github.com/Mustafa-elsherif/cet341-data-cleansing-preprocessing">Road casualty severity — the data work a model depends on</a></h3>
+<p>Three raw government tables joined into one casualty-level dataset, every transformation logged so the run reproduces. The raw file reports 30 missing cells out of 22.9 million; the real figure is 1,233,635, stored as the code minus one. A model trained on that file without checking would be wrong before it started. After the fix, it predicts whether a casualty was killed or seriously injured using only what is known before the outcome.</p>
+<p class="stack">pandas · scikit-learn · Plotly · interactive dashboard</p>
+</div>
+<div class="metrics">
+<div class="metric"><b>389,132</b><span>casualty records analysed</span></div>
+<div class="metric"><b>5.37%</b><span>truly missing, reported as 0.0001%</span></div>
+<div class="metric"><b>22,168</b><span>minus-one values averaged into driver age</span></div>
+<div class="metric"><b>3 &rarr; 1</b><span>tables merged, every change logged</span></div>
+</div>
+</article>
+<article class="item">
+<div>
+<h3><a href="https://github.com/Mustafa-elsherif/dm-diamonds-analysis">Diamond pricing — a full CRISP-DM cycle with anomaly detection</a></h3>
+<p>Business understanding through to evaluation on 53,772 records: a pricing model, a four-tier segmentation of the market, and a one-class SVM that flags listings priced unlike anything else in their class. Deployed as two live dashboards with real-time prediction.</p>
+<p class="stack">scikit-learn · XGBoost · one-class SVM · Streamlit</p>
 <p class="live"><a href="https://dm-diamonds-analysis.streamlit.app">Open the live dashboard</a></p>
 </div>
 <div class="metrics">
 <div class="metric"><b>0.9858</b><span>R&sup2;, polynomial + ridge</span></div>
 <div class="metric"><b>53,772</b><span>records</span></div>
 <div class="metric"><b>4</b><span>market tiers, K-Means</span></div>
-<div class="metric"><b>538</b><span>anomalies, one-class SVM</span></div>
+<div class="metric"><b>538</b><span>anomalies flagged</span></div>
 </div>
 </article>
 <article class="item">
 <div>
-<h3><a href="https://github.com/Mustafa-elsherif/multilingual-health-qa">Multilingual health QA — five low-resource languages</a></h3>
-<p>A maternal and reproductive health question-answering system for languages most models are never trained on. Built for the Zindi and ITU AI/ML challenge, with per-language scoring so the weakest language is visible rather than hidden inside an average.</p>
-<p class="stack">PyTorch · Hugging Face · mT5 fine-tuning · Streamlit</p>
+<h3><a href="https://github.com/Mustafa-elsherif/pmsm-restart-estimation">Motor temperature — sensor time series after a monitoring restart</a></h3>
+<p>Estimating the rotor temperature of an electric motor when its earlier operating history is gone. The split is made at operating-profile level rather than row level, so no profile appears on both sides of the evaluation — the difference between a believable error figure and a flattering one.</p>
+<p class="stack">pandas · scikit-learn · time series · sensor data at 2 Hz</p>
 </div>
 <div class="metrics">
-<div class="metric"><b>0.7215</b><span>ROUGE-L</span></div>
-<div class="metric"><b>29,815</b><span>training samples</span></div>
-<div class="metric"><b>5</b><span>low-resource languages</span></div>
-<div class="metric"><b>6</b><span>language-country configs</span></div>
-</div>
-</article>
-<article class="item">
-<div>
-<h3><a href="https://github.com/Mustafa-elsherif/pmsm-restart-estimation">Motor temperature after a monitoring restart</a></h3>
-<p>Estimating the rotor temperature of an electric motor when its earlier operating history is gone. The split is made at operating-profile level rather than row level, so no profile appears on both sides of the evaluation — which is the difference between a believable error figure and a flattering one.</p>
-<p class="stack">pandas · scikit-learn · time series</p>
-</div>
-<div class="metrics">
-<div class="metric"><b>1,330,816</b><span>sensor readings at 2 Hz</span></div>
+<div class="metric"><b>1,330,816</b><span>sensor readings</span></div>
 <div class="metric"><b>69</b><span>operating profiles</span></div>
 <div class="metric"><b>185 h</b><span>of recorded operation</span></div>
 <div class="metric"><b>0</b><span>profiles leaking across the split</span></div>
+</div>
+</article>
+<article class="item">
+<div>
+<h3><a href="https://github.com/Mustafa-elsherif/maze-solver-ai">Search agents and risk prediction</a></h3>
+<p>An agent solving mazes with BFS, DFS, A* and a Manhattan heuristic, with a decision tree scoring the risk of each path. Algorithms compared on path length, runtime and nodes explored rather than on which one looks cleverest.</p>
+<p class="stack">Python · search algorithms · scikit-learn · Pygame</p>
+</div>
+<div class="metrics">
+<div class="metric"><b>4</b><span>search strategies compared</span></div>
+<div class="metric"><b>3</b><span>axes measured per run</span></div>
+<div class="metric"><b>ML</b><span>risk scoring on path features</span></div>
+<div class="metric"><b>Visual</b><span>step-by-step replay</span></div>
 </div>
 </article>
 </div>
@@ -223,28 +236,36 @@ footer{font-size:14px; color:var(--muted); padding:0 0 60px}
 <div class="sec-head"><h2>What I do</h2></div>
 <div class="caps">
 <div>
-<h3>Cleaning and preparation</h3>
-<p>Messy exports, mismatched tables, placeholder codes posing as values. You get a clean dataset and a log of every change made to it.</p>
+<h3>LLM systems and agents</h3>
+<p>Intent routing, tool-calling agents, retrieval-augmented generation, and structured outputs that are validated before anything downstream trusts them.</p>
 </div>
 <div>
-<h3>Analysis and dashboards</h3>
-<p>Exploratory analysis that answers a question, then a dashboard someone outside the team can open and read. Python, SQL, Plotly, Streamlit, Power BI.</p>
+<h3>Deep learning</h3>
+<p>Neural networks in PyTorch and TensorFlow, transformer fine-tuning, and training runs set up so the result is reproducible rather than lucky.</p>
 </div>
 <div>
-<h3>Models that are tested properly</h3>
-<p>Classification, regression and time series with splits that do not leak and metrics chosen for the decision at hand. scikit-learn, XGBoost, PyTorch, TensorFlow.</p>
+<h3>Natural language processing</h3>
+<p>Classification, question answering and multilingual work, including fine-tuned mT5 on languages with almost no training data available.</p>
 </div>
 <div>
-<h3>Language models in production</h3>
-<p>Text classification, intent routing, retrieval-augmented systems and fine-tuned transformers, with structured outputs that are safe to pass downstream.</p>
+<h3>Vision and signal models</h3>
+<p>Image and sensor data, including neural decoding of pre-movement brain signals and Sentinel-2 and Landsat pipelines on Google Earth Engine.</p>
 </div>
 <div>
-<h3>Data at scale</h3>
-<p>Pipelines on Spark, Hadoop, Kafka and Airflow when the data stops fitting on one machine.</p>
+<h3>Classical machine learning</h3>
+<p>Classification, regression and time series with splits that do not leak and metrics chosen for the decision being made. scikit-learn, XGBoost, LightGBM.</p>
 </div>
 <div>
-<h3>Shipping it</h3>
-<p>Docker, Kubernetes and cloud deployment, so the model ends up somewhere people can use rather than in a notebook.</p>
+<h3>Big data engineering</h3>
+<p>Spark, PySpark, Databricks, Hadoop, Kafka and Airflow when the data stops fitting on one machine.</p>
+</div>
+<div>
+<h3>Data that can be trusted</h3>
+<p>Cleaning, joining and auditing raw sources with a log of every change, because a model is only as honest as the table under it.</p>
+</div>
+<div>
+<h3>Deployment</h3>
+<p>Docker, Kubernetes, cloud VMs and Streamlit, so the model ends up somewhere people can open instead of in a notebook.</p>
 </div>
 </div>
 </div>
@@ -256,17 +277,22 @@ footer{font-size:14px; color:var(--muted); padding:0 0 60px}
 <div class="bg-row">
 <div class="bg-when">2025 &ndash; present</div>
 <div><strong>Data Science &amp; AI Intern — EALB Bank</strong>
-<p>Credit scoring and risk models on financial data, plus the dashboards senior management reads them in.</p></div>
+<p>Credit scoring and risk models on financial data, and the dashboards senior management reads them in.</p></div>
 </div>
 <div class="bg-row">
 <div class="bg-when">2026</div>
 <div><strong>Winner — NASA Space Apps Challenge</strong>
-<p>Crop-rotation decision support for Egyptian farmland built on NASA Earth observation data. My part was the Sentinel-2 and Landsat pipeline, run on Google Earth Engine.</p></div>
+<p>Crop-rotation decision support for Egyptian farmland built on NASA Earth observation data. My part was the Sentinel-2 and Landsat pipeline, processed on Google Earth Engine.</p></div>
 </div>
 <div class="bg-row">
 <div class="bg-when">2026</div>
-<div><strong>Co-author — research paper on routing security</strong>
+<div><strong>Co-author — research on reinforcement learning routing security</strong>
 <p>Robustness of deep reinforcement learning routing to telemetry poisoning in software-defined networks. Ten PPO agents, four threat models, an audit of thirteen prior works.</p></div>
+</div>
+<div class="bg-row">
+<div class="bg-when">Ongoing</div>
+<div><strong>Research — neural decoding and federated learning</strong>
+<p>Decoding pre-movement intent from brain signals, and federated learning for intrusion detection across IoT devices that never share their raw data.</p></div>
 </div>
 <div class="bg-row">
 <div class="bg-when">2024 &ndash; 2026</div>
@@ -280,8 +306,8 @@ footer{font-size:14px; color:var(--muted); padding:0 0 60px}
 </div>
 <div class="bg-row">
 <div class="bg-when">Certified</div>
-<div><strong>DeepLearning.AI &amp; Stanford · AWS · UC Irvine · Anthropic</strong>
-<p>Supervised Machine Learning; Unsupervised Learning, Recommenders and Reinforcement Learning; AI For Everyone; IT and AWS Cloud; IoT and Embedded Systems; Claude 101. In progress: IBM Data Science Professional Certificate and the NLP Specialization.</p></div>
+<div><strong>DeepLearning.AI &amp; Stanford · AWS · UC Irvine · Anthropic · Huawei</strong>
+<p>Supervised Machine Learning; Unsupervised Learning, Recommenders and Reinforcement Learning; AI For Everyone; IT and AWS Cloud; IoT and Embedded Systems; Claude 101; NTI Big Data V5.5. In progress: IBM Data Science Professional Certificate and the NLP Specialization.</p></div>
 </div>
 </div>
 </div>
@@ -289,7 +315,7 @@ footer{font-size:14px; color:var(--muted); padding:0 0 60px}
 <section class="contact" id="contact">
 <div class="wrap">
 <div class="sec-head"><h2>Working together</h2></div>
-<p>Send me the dataset and the question you need answered. I will tell you honestly whether the data can answer it, what it would take, and what you would get back.</p>
+<p>Tell me what you want the system to do and what data exists today. I will tell you honestly whether it can be built, what it would take, and what you would get back.</p>
 <a class="mail" href="mailto:mustafaelsherif99@gmail.com">mustafaelsherif99@gmail.com</a>
 <div class="links">
 <a class="btn" href="https://github.com/Mustafa-elsherif">GitHub</a>
@@ -298,6 +324,6 @@ footer{font-size:14px; color:var(--muted); padding:0 0 60px}
 </div>
 </section>
 </main>
-<footer><div class="wrap">Cairo, Egypt · Available for freelance and research collaboration</div></footer>
+<footer><div class="wrap">Cairo, Egypt · Available for freelance work and research collaboration</div></footer>
 </body>
 </html>

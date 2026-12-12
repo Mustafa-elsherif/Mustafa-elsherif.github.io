@@ -3,327 +3,415 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mustafa Nabil Abdelraheem — AI &amp; Machine Learning Engineer</title>
-<meta name="description" content="AI and machine learning engineer in Cairo. LLM systems and agents, deep learning, NLP, computer vision, and the data platforms underneath them.">
+<title>Mustafa Nabil Abdelraheem, AI &amp; Machine Learning Engineer</title>
+<meta name="description" content="AI and machine learning engineer and researcher in Cairo. Multi-agent systems, computer vision, neural decoding, forecasting and NLP, each shipped as a live product with results measured on held-out data.">
+<meta property="og:title" content="Mustafa Nabil Abdelraheem, AI &amp; Machine Learning Engineer">
+<meta property="og:description" content="Live AI systems with numbers measured on data the models never saw.">
+<meta property="og:url" content="https://mustafa-elsherif.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <style>
 :root{
---paper:#E6E9E3; --paper2:#DCE0D6; --ink:#131A16; --muted:#5A6A5F;
---accent:#0E4F3C; --flag:#B8431A; --rule:rgba(19,26,22,.14);
---measure:66ch;
+--paper:#E7EAE3; --panel:#DCE1D7; --ink:#121915; --muted:#55655A;
+--accent:#0E4F3C; --signal:#B4461F; --rule:rgba(18,25,21,.15);
+--measure:64ch;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{
-margin:0; background:var(--paper); color:var(--ink);
-font-family:"Source Serif 4",Georgia,serif; font-size:17px; line-height:1.62;
--webkit-font-smoothing:antialiased;
-}
-h1,h2,h3,.g{font-family:"Bricolage Grotesque",system-ui,sans-serif; font-weight:600; line-height:1.05; letter-spacing:-.02em}
+body{margin:0; background:var(--paper); color:var(--ink); font-family:"Source Serif 4",Georgia,serif; font-size:17px; line-height:1.65; -webkit-font-smoothing:antialiased}
+h1,h2,h3,.g{font-family:"Bricolage Grotesque",system-ui,sans-serif; font-weight:600; line-height:1.08; letter-spacing:-.02em}
 a{color:inherit}
-.wrap{max-width:1080px; margin:0 auto; padding:0 28px}
+.wrap{max-width:1100px; margin:0 auto; padding:0 28px}
+:focus-visible{outline:2px solid var(--accent); outline-offset:3px}
+
+/* masthead */
 .masthead{border-bottom:1px solid var(--rule)}
-.masthead .wrap{display:flex; flex-wrap:wrap; gap:14px 26px; align-items:baseline; padding-top:22px; padding-bottom:18px}
-.name{font-size:19px; font-weight:800; letter-spacing:-.01em}
-.nav{margin-left:auto; display:flex; gap:22px; font-size:15px}
+.masthead .wrap{display:flex; flex-wrap:wrap; gap:12px 26px; align-items:baseline; padding-top:22px; padding-bottom:18px}
+.name{font-size:19px; font-weight:800; letter-spacing:-.01em; text-decoration:none}
+.nav{margin-left:auto; display:flex; flex-wrap:wrap; gap:22px; font-family:"Bricolage Grotesque",sans-serif; font-size:15px}
 .nav a{text-decoration:none; color:var(--muted); border-bottom:1px solid transparent; padding-bottom:2px}
 .nav a:hover,.nav a:focus-visible{color:var(--ink); border-bottom-color:var(--accent)}
-.hero{padding:76px 0 64px; border-bottom:1px solid var(--rule)}
-.role{font-size:15px; color:var(--muted); margin:0 0 38px}
-.ledger{display:grid; grid-template-columns:1fr; gap:4px; margin:0 0 34px}
-.ledger-row{display:flex; align-items:baseline; gap:18px; flex-wrap:wrap; padding:10px 0; border-bottom:1px dashed var(--rule)}
-.ledger-row:last-child{border-bottom:0}
-.ledger-label{font-size:14px; color:var(--muted); min-width:300px; flex:0 0 auto}
-.fig{font-family:"Bricolage Grotesque",sans-serif; font-weight:800; letter-spacing:-.04em; font-variant-numeric:tabular-nums}
-.fig-small{font-size:clamp(30px,5vw,46px); color:var(--muted); text-decoration:line-through; text-decoration-thickness:2px; text-decoration-color:var(--flag)}
-.fig-big{font-size:clamp(46px,10.5vw,104px); color:var(--ink)}
-.fig-big em{font-style:normal; color:var(--flag)}
-h1{font-size:clamp(26px,3.4vw,36px); max-width:26ch; margin:0 0 22px; font-weight:600}
-.lede{max-width:var(--measure); font-size:19px; margin:0 0 30px}
+
+/* hero */
+.hero{padding:72px 0 64px; border-bottom:1px solid var(--rule)}
+.hero-grid{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.15fr); gap:56px; align-items:start}
+.role{font-family:"Bricolage Grotesque",sans-serif; font-size:15px; color:var(--muted); margin:0 0 22px}
+h1{font-size:clamp(30px,4.2vw,48px); margin:0 0 24px; max-width:16ch}
+.lede{font-size:19px; margin:0 0 30px; max-width:46ch}
 .links{display:flex; flex-wrap:wrap; gap:10px}
-.btn{display:inline-block; text-decoration:none; font-family:"Bricolage Grotesque",sans-serif; font-size:15px; padding:11px 20px; border:1px solid var(--ink); background:transparent}
+.btn{display:inline-block; text-decoration:none; font-family:"Bricolage Grotesque",sans-serif; font-size:15px; padding:11px 20px; border:1px solid var(--ink)}
 .btn:hover,.btn:focus-visible{background:var(--ink); color:var(--paper)}
 .btn-solid{background:var(--accent); border-color:var(--accent); color:var(--paper)}
 .btn-solid:hover,.btn-solid:focus-visible{background:var(--ink); border-color:var(--ink)}
-section{padding:66px 0; border-bottom:1px solid var(--rule)}
-.sec-head{display:flex; align-items:baseline; gap:16px; margin-bottom:38px}
-.sec-head h2{font-size:clamp(22px,2.6vw,28px); margin:0}
-.sec-head span{font-size:14px; color:var(--muted); margin-left:auto}
-.work{display:grid; gap:0}
-.item{display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:34px; padding:34px 0; border-top:1px solid var(--rule)}
-.item:first-child{border-top:0; padding-top:0}
-.item h3{font-size:21px; margin:0 0 10px}
-.item h3 a{text-decoration:none; border-bottom:2px solid var(--accent)}
-.item h3 a:hover,.item h3 a:focus-visible{color:var(--accent)}
-.item p{margin:0 0 14px; max-width:58ch}
+
+/* the register: the one bold element on the page */
+.register{border-top:2px solid var(--ink)}
+.register caption{caption-side:top; text-align:left; font-family:"Bricolage Grotesque",sans-serif; font-size:14px; color:var(--muted); padding:0 0 10px}
+.register table{width:100%; border-collapse:collapse}
+.register tr{border-bottom:1px solid var(--rule)}
+.register th,.register td{padding:12px 0; vertical-align:baseline; text-align:left; font-weight:400}
+.register th{font-family:"Bricolage Grotesque",sans-serif; font-weight:600; font-size:16px; width:30%; padding-right:14px}
+.register th a{text-decoration:none}
+.register th a:hover,.register th a:focus-visible{color:var(--accent)}
+.register .what{font-size:14.5px; color:var(--muted); line-height:1.4; padding-right:14px}
+.register .num{text-align:right; white-space:nowrap; font-family:"Bricolage Grotesque",sans-serif; font-weight:800; font-size:clamp(24px,3vw,34px); letter-spacing:-.035em; font-variant-numeric:tabular-nums}
+.register .base{display:block; font-weight:400; font-size:13px; letter-spacing:0; color:var(--muted)}
+.register .base s{text-decoration-color:var(--signal); text-decoration-thickness:2px}
+
+/* sections */
+section{padding:68px 0; border-bottom:1px solid var(--rule)}
+.sec-head{display:flex; flex-wrap:wrap; align-items:baseline; gap:8px 18px; margin-bottom:36px}
+.sec-head h2{font-size:clamp(23px,2.7vw,30px); margin:0}
+.sec-head p{margin:0; font-size:15px; color:var(--muted)}
+
+/* featured work */
+.item{display:grid; grid-template-columns:minmax(0,1.4fr) minmax(0,1fr); gap:40px; padding:38px 0; border-top:1px solid var(--rule)}
+.item:first-of-type{border-top:0; padding-top:0}
+.item h3{font-size:24px; margin:0 0 4px}
+.item .kind{font-family:"Bricolage Grotesque",sans-serif; font-size:15px; color:var(--muted); margin:0 0 14px}
+.item p{margin:0 0 14px; max-width:60ch}
 .stack{font-family:"Bricolage Grotesque",sans-serif; font-size:13.5px; color:var(--muted)}
-.metrics{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1px; background:var(--rule); border:1px solid var(--rule); align-self:start}
-.metric{background:var(--paper2); padding:14px 16px}
-.metric b{display:block; font-family:"Bricolage Grotesque",sans-serif; font-weight:800; font-size:23px; letter-spacing:-.03em; font-variant-numeric:tabular-nums}
-.metric span{display:block; font-size:12.5px; color:var(--muted); line-height:1.35; margin-top:3px}
-.live{font-size:13.5px; color:var(--accent); font-family:"Bricolage Grotesque",sans-serif}
-.caps{display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:30px}
-.caps h3{font-size:15px; margin:0 0 8px; color:var(--accent)}
-.caps p{margin:0; font-size:16px; color:var(--muted)}
-.bg-list{display:grid; gap:0; max-width:860px}
-.bg-row{display:grid; grid-template-columns:148px 1fr; gap:26px; padding:16px 0; border-top:1px solid var(--rule)}
-.bg-row:first-child{border-top:0}
-.bg-when{font-family:"Bricolage Grotesque",sans-serif; font-size:14px; color:var(--muted)}
-.bg-row strong{font-weight:600}
-.bg-row p{margin:4px 0 0; color:var(--muted); font-size:16px}
-.contact{padding:66px 0 84px; border-bottom:0}
+.go{display:flex; flex-wrap:wrap; gap:8px 20px; font-family:"Bricolage Grotesque",sans-serif; font-size:15px; margin-top:16px}
+.go a{text-decoration:none; border-bottom:2px solid var(--accent); padding-bottom:1px}
+.go a:hover,.go a:focus-visible{color:var(--accent)}
+.measured{align-self:start; background:var(--panel); border-left:3px solid var(--accent); padding:18px 20px}
+.measured dl{margin:0; display:grid; grid-template-columns:auto 1fr; gap:8px 16px; align-items:baseline}
+.measured dt{font-family:"Bricolage Grotesque",sans-serif; font-weight:800; font-size:22px; letter-spacing:-.03em; font-variant-numeric:tabular-nums; white-space:nowrap}
+.measured dd{margin:0; font-size:14.5px; color:var(--muted); line-height:1.4}
+.limit{margin:16px 0 0; padding-top:12px; border-top:1px solid var(--rule); font-size:14.5px; line-height:1.45; color:var(--ink)}
+.limit b{font-family:"Bricolage Grotesque",sans-serif; font-weight:600; color:var(--signal)}
+
+/* studies */
+.studies{width:100%; border-collapse:collapse}
+.studies th,.studies td{text-align:left; vertical-align:baseline; padding:15px 18px 15px 0; border-top:1px solid var(--rule)}
+.studies thead th{border-top:0; font-family:"Bricolage Grotesque",sans-serif; font-weight:400; font-size:14px; color:var(--muted); padding-top:0}
+.studies tbody th{font-family:"Bricolage Grotesque",sans-serif; font-weight:600; font-size:17px; white-space:nowrap}
+.studies td{font-size:16px}
+.studies td.res{color:var(--muted); font-size:15px}
+.studies .open{font-family:"Bricolage Grotesque",sans-serif; font-size:14px; white-space:nowrap}
+.skills tbody th{white-space:normal; width:22%}
+.studies .open a{text-decoration:none; border-bottom:1px solid var(--accent)}
+
+/* research, background */
+.rows{max-width:900px}
+.row{display:grid; grid-template-columns:150px 1fr; gap:26px; padding:18px 0; border-top:1px solid var(--rule)}
+.row:first-child{border-top:0; padding-top:0}
+.when{font-family:"Bricolage Grotesque",sans-serif; font-size:14px; color:var(--muted); padding-top:2px}
+.row strong{font-weight:600}
+.row p{margin:4px 0 0; color:var(--muted); font-size:16px; max-width:var(--measure)}
+.row a{color:var(--ink)}
+
+.caps{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:28px 34px}
+.caps h3{font-size:16px; margin:0 0 6px; color:var(--accent)}
+.caps p{margin:0; font-size:15.5px; color:var(--muted)}
+
+.contact{padding:68px 0 84px; border-bottom:0}
 .contact p{max-width:var(--measure); font-size:19px}
 .mail{font-family:"Bricolage Grotesque",sans-serif; font-size:clamp(22px,4vw,40px); font-weight:600; text-decoration:none; border-bottom:3px solid var(--accent); display:inline-block; margin:8px 0 26px; word-break:break-all}
 .mail:hover,.mail:focus-visible{color:var(--accent)}
 footer{font-size:14px; color:var(--muted); padding:0 0 60px}
-:focus-visible{outline:2px solid var(--accent); outline-offset:3px}
-@media (max-width:820px){
+
+@media (max-width:900px){
+.hero-grid{grid-template-columns:1fr; gap:44px}
 .item{grid-template-columns:1fr; gap:22px}
-.ledger-label{min-width:0; flex:1 0 100%}
-.bg-row{grid-template-columns:1fr; gap:2px}
+.row{grid-template-columns:1fr; gap:2px}
 .nav{width:100%; margin-left:0; gap:18px}
+.studies thead{display:none}
+.studies,.studies tbody,.studies tr,.studies th,.studies td{display:block; width:100%}
+.studies tr{border-top:1px solid var(--rule); padding:14px 0}
+.studies th,.studies td{border-top:0; padding:2px 0}
+}
+@media (max-width:520px){
+.register th{width:auto}
+.register .what{display:none}
 }
 @media (prefers-reduced-motion:no-preference){
-.reveal{opacity:0; transform:translateY(10px); animation:rise .7s cubic-bezier(.2,.7,.3,1) forwards}
-.reveal:nth-child(1){animation-delay:.05s}
-.reveal:nth-child(2){animation-delay:.18s}
-.reveal:nth-child(3){animation-delay:.31s}
-@keyframes rise{to{opacity:1; transform:none}}
+.register tbody tr{opacity:0; animation:fill .5s ease-out forwards}
+.register tbody tr:nth-child(1){animation-delay:.10s}
+.register tbody tr:nth-child(2){animation-delay:.18s}
+.register tbody tr:nth-child(3){animation-delay:.26s}
+.register tbody tr:nth-child(4){animation-delay:.34s}
+.register tbody tr:nth-child(5){animation-delay:.42s}
+.register tbody tr:nth-child(6){animation-delay:.50s}
+.register tbody tr:nth-child(7){animation-delay:.58s}
+@keyframes fill{to{opacity:1}}
 }
 </style>
 </head>
 <body>
 <header class="masthead">
 <div class="wrap">
-<div class="name g">Mustafa Nabil Abdelraheem</div>
-<nav class="nav">
+<a class="name g" href="#top">Mustafa Nabil Abdelraheem</a>
+<nav class="nav" aria-label="Sections">
 <a href="#work">Work</a>
-<a href="#capabilities">What I do</a>
+<a href="#studies">Studies</a>
+<a href="#skills">Skills</a>
+<a href="#research">Research</a>
 <a href="#background">Background</a>
 <a href="#contact">Contact</a>
 </nav>
 </div>
 </header>
-<main>
+
+<main id="top">
 <div class="hero">
-<div class="wrap">
-<p class="role">AI &amp; Machine Learning Engineer · LLM systems, agents, deep learning · Cairo, Egypt</p>
-<div class="ledger">
-<div class="ledger-row reveal">
-<span class="ledger-label">Classifier trained on 40 labelled examples</span>
-<span class="fig fig-small">0.583</span>
-</div>
-<div class="ledger-row reveal">
-<span class="ledger-label">Zero-shot model, no training data at all</span>
-<span class="fig fig-big">0.9<em>50</em></span>
-</div>
-</div>
-<div class="reveal">
-<h1>The hard part of AI engineering is knowing which model the problem actually needs.</h1>
-<p class="lede">Those are macro F1 scores from the same routing task, built twice and tested on the same messages. I build AI systems end to end — LLM and agent pipelines, fine-tuned transformers, deep learning models, and the data platforms underneath them — and I report the number that holds up, not the one that flatters.</p>
+<div class="wrap hero-grid">
+<div>
+<p class="role">AI &amp; Machine Learning Engineer and Researcher, Cairo</p>
+<h1>I build AI systems people can open, and I report the number that holds up.</h1>
+<p class="lede">LLM agents and RAG, deep learning, computer vision, NLP, forecasting and data science. Each project here has a working demo, a baseline it had to beat, and a test set it never saw during training.</p>
 <div class="links">
 <a class="btn btn-solid" href="#work">See the work</a>
 <a class="btn" href="https://github.com/Mustafa-elsherif">GitHub</a>
 <a class="btn" href="https://www.linkedin.com/in/mustafa-elsherif-77b74729a">LinkedIn</a>
 </div>
 </div>
+
+<div class="register">
+<table>
+<caption>Measured on held-out data</caption>
+<tbody>
+<tr><th scope="row"><a href="#aegis-x">AEGIS X</a></th><td class="what">Unsupported claims that reached an incident plan, five real incidents</td><td class="num">0</td></tr>
+<tr><th scope="row"><a href="#volition">Volition</a></th><td class="what">ROC AUC, one model across ten mice</td><td class="num">0.78<span class="base">chance <s>0.50</s></span></td></tr>
+<tr><th scope="row"><a href="#skywarden">SkyWarden</a></th><td class="what">mAP@50, drone detection in the browser</td><td class="num">0.932</td></tr>
+<tr><th scope="row"><a href="#facet">Facet</a></th><td class="what">Mean error, diamond price</td><td class="num">$259<span class="base">Ridge <s>$460</s></span></td></tr>
+<tr><th scope="row"><a href="#pharos">Pharos</a></th><td class="what">Forecast error below a seasonal baseline, eight drug groups</td><td class="num">25.1%</td></tr>
+<tr><th scope="row"><a href="#tenura">Tenura</a></th><td class="what">ROC AUC, employee attrition</td><td class="num">0.790</td></tr>
+<tr><th scope="row"><a href="#studies">Kerbfolio</a></th><td class="what">Macro F1 on a full future year of road casualties</td><td class="num">0.608</td></tr>
+</tbody>
+</table>
 </div>
 </div>
+</div>
+
 <section id="work">
 <div class="wrap">
-<div class="sec-head"><h2>Selected work</h2><span>Numbers as measured, not as hoped</span></div>
-<div class="work">
-<article class="item">
+<div class="sec-head"><h2>Featured work</h2><p>Every project is live and the code is public.</p></div>
+
+<article class="item" id="aegis-x">
 <div>
-<h3><a href="https://github.com/Mustafa-elsherif/kio-intent-router">KIO intent router — the routing layer under a two-agent system</a></h3>
-<p>A customer-facing assistant with a support agent and a sales agent needs one decision before anything else happens: which agent gets the message. Route it wrong and retrieval searches the wrong knowledge base, so the answer cannot recover. I built that router twice — a cross-validated SVM against a zero-shot transformer returning a validated structured decision — and tested both on the same held-out messages. They disagree on seven; the zero-shot model is right on all seven.</p>
-<p class="stack">transformers · zero-shot classification · structured outputs · scikit-learn · McNemar test</p>
+<h3>AEGIS X</h3>
+<p class="kind">Multi-agent crisis intelligence, AI Summit Hackathon 2026 team project</p>
+<p>In the first hour of a fire, explosion or chemical release, a commander has scattered reports and minutes to decide. Eleven agents turn those reports into a checked Incident Action Plan: hazard zones from physics models, exposed population from open census grids, hospital assignments solved on the real road network, ranked what-if options, and public alerts in five languages plus an Egyptian Arabic SMS.</p>
+<p>The language model only reads and writes language. Every distance, head count and travel time comes from a deterministic tool and is logged with its source, and three independent gates stop the run before an unsupported claim reaches the commander.</p>
+<p class="stack">LangGraph, Gemini, YOLO11, PyTorch, Hugging Face, ONNX Runtime, OR-Tools, NetworkX, FastAPI, React, MapLibre, Docker</p>
+<div class="go"><a href="https://aegis-x-juk8.onrender.com">Open the live demo</a><a href="https://github.com/Mustafa-elsherif/aegis-x">Read the code</a></div>
 </div>
-<div class="metrics">
-<div class="metric"><b>0.950</b><span>macro F1, decision model</span></div>
-<div class="metric"><b>0.583</b><span>macro F1, trained classifier</span></div>
-<div class="metric"><b>p = 0.0156</b><span>exact McNemar, significant</span></div>
-<div class="metric"><b>0</b><span>labelled examples the winner needed</span></div>
+<div class="measured">
+<dl>
+<dt>5 / 5</dt><dd>reference incidents classified correctly</dd>
+<dt>0</dt><dd>unsupported claims reached a plan</dd>
+<dt>56 / 56</dt><dd>physics validation tests pass</dd>
+<dt>1.1 s</dt><dd>average run, first report to plan</dd>
+</dl>
+<p class="limit"><b>Limit.</b> On a rural Nigerian incident the third gate sent the plan back with two items unresolved. The system shows that to the commander instead of hiding it.</p>
 </div>
 </article>
-<article class="item">
+
+<article class="item" id="volition">
 <div>
-<h3><a href="https://github.com/Mustafa-elsherif/multilingual-health-qa">Multilingual health QA — a fine-tuned transformer for five low-resource languages</a></h3>
-<p>Maternal and reproductive health question answering in African languages most models are never trained on. mT5-small fine-tuned across six language-country configurations, scored per language so the weakest one stays visible instead of disappearing into an average. Built for the Zindi and ITU AI/ML challenge.</p>
-<p class="stack">PyTorch · Hugging Face Transformers · mT5 fine-tuning · Streamlit</p>
+<h3>Volition</h3>
+<p class="kind">Neural choice decoding, single-author preprint</p>
+<p>Volition reads the firing of recorded neurons in the 0.1 seconds before a mouse moves and predicts which way it chose. Each neuron is a token made of its firing rate and its brain region, so one set transformer reads sessions with completely different neurons. It runs in the browser and shows the attention over neurons and regions behind every prediction.</p>
+<p class="stack">PyTorch, set transformers, ONNX Runtime Web, FastAPI, IBL Brain-Wide Map</p>
+<div class="go"><a href="https://mustafa-elsherif.github.io/volition/">Open the live demo</a><a href="https://doi.org/10.5281/zenodo.24616025">Read the preprint</a><a href="https://github.com/Mustafa-elsherif/volition">Read the code</a></div>
 </div>
-<div class="metrics">
-<div class="metric"><b>0.7215</b><span>ROUGE-L</span></div>
-<div class="metric"><b>29,815</b><span>training samples</span></div>
-<div class="metric"><b>5</b><span>low-resource languages</span></div>
-<div class="metric"><b>6</b><span>language-country configs</span></div>
+<div class="measured">
+<dl>
+<dt>0.78</dt><dd>ROC AUC on held-out trials, 95% CI 0.75 to 0.81</dd>
+<dt>0.044</dt><dd>expected calibration error</dd>
+<dt>10</dt><dd>sessions from ten mice, one shared model</dd>
+</dl>
+<p class="limit"><b>Limit.</b> A model retrained for one animal is more accurate, and transfer to an unseen animal stays near chance. The paper reports both.</p>
 </div>
 </article>
-<article class="item">
+
+<article class="item" id="skywarden">
 <div>
-<h3><a href="https://github.com/Mustafa-elsherif/HR-Analytics-AI-System-v2">HR analytics system — machine learning on Spark, shipped as a dashboard</a></h3>
-<p>An end-to-end attrition pipeline on Databricks: a Random Forest predicts who is likely to leave, K-Means groups the workforce, and a live dashboard turns both into five staffing recommendations a manager can act on without opening a notebook.</p>
-<p class="stack">Apache Spark · PySpark · Databricks · scikit-learn · Streamlit</p>
-<p class="live"><a href="https://hr-analytics-ai-system.streamlit.app">Open the live dashboard</a></p>
+<h3>SkyWarden</h3>
+<p class="kind">Drone detection that runs on the device</p>
+<p>Upload an image or a video frame and a fine-tuned YOLOv8n finds drones, draws boxes with confidence, and gives a rule-based threat read-out anyone can follow. The model runs in the browser, so images never leave the device. The same ONNX file serves a FastAPI endpoint and a grounded analyst assistant.</p>
+<p class="stack">YOLOv8, PyTorch, Ultralytics, ONNX Runtime Web, FastAPI, RAG with Gemini</p>
+<div class="go"><a href="https://mustafa-elsherif.github.io/skywarden/">Open the live demo</a><a href="https://github.com/Mustafa-elsherif/skywarden">Read the code</a></div>
 </div>
-<div class="metrics">
-<div class="metric"><b>88.98%</b><span>accuracy, F1 0.87</span></div>
-<div class="metric"><b>1,470 &times; 35</b><span>employees by features</span></div>
-<div class="metric"><b>194</b><span>high-risk employees flagged</span></div>
-<div class="metric"><b>13.2%</b><span>of the workforce</span></div>
+<div class="measured">
+<dl>
+<dt>0.957</dt><dd>precision</dd>
+<dt>0.887</dt><dd>recall</dd>
+<dt>0.932</dt><dd>mAP@50 on 203 held-out images</dd>
+</dl>
+<p class="limit"><b>Limit.</b> One class from about 1,400 public images. Birds and aircraft are treated as background and measured, not assumed.</p>
 </div>
 </article>
-<article class="item">
+
+<article class="item" id="tenura">
 <div>
-<h3><a href="https://github.com/Mustafa-elsherif/cet341-data-cleansing-preprocessing">Road casualty severity — the data work a model depends on</a></h3>
-<p>Three raw government tables joined into one casualty-level dataset, every transformation logged so the run reproduces. The raw file reports 30 missing cells out of 22.9 million; the real figure is 1,233,635, stored as the code minus one. A model trained on that file without checking would be wrong before it started. After the fix, it predicts whether a casualty was killed or seriously injured using only what is known before the outcome.</p>
-<p class="stack">pandas · scikit-learn · Plotly · interactive dashboard</p>
+<h3>Tenura</h3>
+<p class="kind">Employee attrition and workforce risk</p>
+<p>Tenura scores every employee's risk of leaving, explains each score with the factors behind it, and suggests a retention action. Managers get a register they can filter, analysts get a what-if predictor, and an assistant answers questions from the real data. The whole interface works in English and Arabic, right to left.</p>
+<p class="stack">scikit-learn, XGBoost, SHAP, Gemini assistant, FastAPI, React, Docker, GitHub Actions</p>
+<div class="go"><a href="https://mustafa-elsherif.github.io/tenura/">Open the live demo</a><a href="https://github.com/Mustafa-elsherif/tenura">Read the code</a></div>
 </div>
-<div class="metrics">
-<div class="metric"><b>389,132</b><span>casualty records analysed</span></div>
-<div class="metric"><b>5.37%</b><span>truly missing, reported as 0.0001%</span></div>
-<div class="metric"><b>22,168</b><span>minus-one values averaged into driver age</span></div>
-<div class="metric"><b>3 &rarr; 1</b><span>tables merged, every change logged</span></div>
+<div class="measured">
+<dl>
+<dt>0.790</dt><dd>test ROC AUC, calibrated model</dd>
+<dt>0.826</dt><dd>cross-validated ROC AUC, chosen over Random Forest and XGBoost</dd>
+<dt>1,470</dt><dd>employees, 35 fields</dd>
+</dl>
+<p class="limit"><b>Limit.</b> Recall at the default threshold is 0.36, so the register ranks risk rather than making yes or no calls.</p>
 </div>
 </article>
-<article class="item">
+
+<article class="item" id="facet">
 <div>
-<h3><a href="https://github.com/Mustafa-elsherif/dm-diamonds-analysis">Diamond pricing — a full CRISP-DM cycle with anomaly detection</a></h3>
-<p>Business understanding through to evaluation on 53,772 records: a pricing model, a four-tier segmentation of the market, and a one-class SVM that flags listings priced unlike anything else in their class. Deployed as two live dashboards with real-time prediction.</p>
-<p class="stack">scikit-learn · XGBoost · one-class SVM · Streamlit</p>
-<p class="live"><a href="https://dm-diamonds-analysis.streamlit.app">Open the live dashboard</a></p>
+<h3>Facet</h3>
+<p class="kind">Diamond price intelligence</p>
+<p>Set carat, cut, colour, clarity and proportions and get a fair value with an 80% range, the attributes that moved the price, stones listed below their modelled worth, and search in plain English. The production XGBoost trees run in the browser, so the demo gives the same numbers as the API.</p>
+<p class="stack">XGBoost, SHAP, Gemini assistant, FastAPI, pytest</p>
+<div class="go"><a href="https://mustafa-elsherif.github.io/facet/">Open the live demo</a><a href="https://github.com/Mustafa-elsherif/facet">Read the code</a></div>
 </div>
-<div class="metrics">
-<div class="metric"><b>0.9858</b><span>R&sup2;, polynomial + ridge</span></div>
-<div class="metric"><b>53,772</b><span>records</span></div>
-<div class="metric"><b>4</b><span>market tiers, K-Means</span></div>
-<div class="metric"><b>538</b><span>anomalies flagged</span></div>
+<div class="measured">
+<dl>
+<dt>0.983</dt><dd>R² on held-out stones</dd>
+<dt>$259</dt><dd>mean absolute error, against $460 for Ridge</dd>
+<dt>6.2%</dt><dd>mean absolute percentage error</dd>
+</dl>
 </div>
 </article>
-<article class="item">
+
+<article class="item" id="pharos">
 <div>
-<h3><a href="https://github.com/Mustafa-elsherif/pmsm-restart-estimation">Motor temperature — sensor time series after a monitoring restart</a></h3>
-<p>Estimating the rotor temperature of an electric motor when its earlier operating history is gone. The split is made at operating-profile level rather than row level, so no profile appears on both sides of the evaluation — the difference between a believable error figure and a flattering one.</p>
-<p class="stack">pandas · scikit-learn · time series · sensor data at 2 Hz</p>
+<h3>Pharos</h3>
+<p class="kind">Pharmacy demand intelligence</p>
+<p>Six years of daily pharmacy sales become an operations tool: a 30-day forecast per drug group with an uncertainty band, restock and expiry alerts, detection of unusual sales days, and a drug-information assistant that declines personal dosing questions.</p>
+<p class="stack">XGBoost, Isolation Forest, time series, FastAPI, RAG with Gemini</p>
+<div class="go"><a href="https://mustafa-elsherif.github.io/pharos-demand-intelligence/">Open the live demo</a><a href="https://github.com/Mustafa-elsherif/pharos-demand-intelligence">Read the code</a></div>
 </div>
-<div class="metrics">
-<div class="metric"><b>1,330,816</b><span>sensor readings</span></div>
-<div class="metric"><b>69</b><span>operating profiles</span></div>
-<div class="metric"><b>185 h</b><span>of recorded operation</span></div>
-<div class="metric"><b>0</b><span>profiles leaking across the split</span></div>
+<div class="measured">
+<dl>
+<dt>25.1%</dt><dd>lower error than a seasonal-naive forecast</dd>
+<dt>8</dt><dd>drug groups</dd>
+<dt>2,106</dt><dd>days of sales with no gaps</dd>
+</dl>
 </div>
 </article>
-<article class="item">
+
+<article class="item" id="larder">
 <div>
-<h3><a href="https://github.com/Mustafa-elsherif/maze-solver-ai">Search agents and risk prediction</a></h3>
-<p>An agent solving mazes with BFS, DFS, A* and a Manhattan heuristic, with a decision tree scoring the risk of each path. Algorithms compared on path length, runtime and nodes explored rather than on which one looks cleverest.</p>
-<p class="stack">Python · search algorithms · scikit-learn · Pygame</p>
+<h3>Larder</h3>
+<p class="kind">Recipe discovery from what you already have</p>
+<p>List what is in your kitchen and Larder ranks recipes by how much of each you can already make. A recipe embedding powers "more like this", a regression model estimates nutrition where the source has none and labels it as an estimate, and an assistant answers cooking questions in the user's language.</p>
+<p class="stack">TF-IDF, truncated SVD embeddings, ridge regression, FastAPI, RAG with Gemini</p>
+<div class="go"><a href="https://mustafa-elsherif.github.io/larder/">Open the live demo</a><a href="https://github.com/Mustafa-elsherif/larder">Read the code</a></div>
 </div>
-<div class="metrics">
-<div class="metric"><b>4</b><span>search strategies compared</span></div>
-<div class="metric"><b>3</b><span>axes measured per run</span></div>
-<div class="metric"><b>ML</b><span>risk scoring on path features</span></div>
-<div class="metric"><b>Visual</b><span>step-by-step replay</span></div>
+<div class="measured">
+<dl>
+<dt>6&times;</dt><dd>more shared categories among recommended recipes than random pairs</dd>
+<dt>2,600</dt><dd>cleaned recipes</dd>
+</dl>
+<p class="limit"><b>Limit.</b> Nutrition from ingredient text without quantities is noisy. It beats a median guess on every nutrient, with a modest R².</p>
 </div>
 </article>
+</div>
+</section>
+
+<section id="studies">
+<div class="wrap">
+<div class="sec-head"><h2>Studies and interactive tools</h2><p>Smaller projects, each built around one question.</p></div>
+<table class="studies">
+<thead><tr><th scope="col">Project</th><th scope="col">Question</th><th scope="col">Result</th><th scope="col"><span class="g">Links</span></th></tr></thead>
+<tbody>
+<tr><th scope="row">Kerbfolio</th><td>How often is a recorded road injury serious or fatal, by road user, age, lighting and speed limit?</td><td class="res">Trained on 2023, tested on 123,323 casualties from 2025, macro F1 0.608</td><td class="open"><a href="https://mustafa-elsherif.github.io/kerbfolio/">Open</a> <a href="https://github.com/Mustafa-elsherif/kerbfolio">Code</a></td></tr>
+<tr><th scope="row">Touchline Fold</th><td>What could team ratings have said about the 2026 World Cup before kickoff?</td><td class="res">Elo and Poisson model, 60.6% over 104 matches, every miss shown</td><td class="open"><a href="https://mustafa-elsherif.github.io/touchlinefold/">Open</a> <a href="https://github.com/Mustafa-elsherif/touchlinefold">Code</a></td></tr>
+<tr><th scope="row">Relayfinch</th><td>Should a customer message go to support, to sales, or to a person?</td><td class="res">33 KB neural router in the browser, macro F1 0.950</td><td class="open"><a href="https://mustafa-elsherif.github.io/relayfinch/">Open</a> <a href="https://github.com/Mustafa-elsherif/relayfinch">Code</a></td></tr>
+<tr><th scope="row">Nidarae</th><td>Can a maternal health guide answer in English, Kiswahili and Arabic with a source for every answer?</td><td class="res">Multilingual E5 with a trained projection, 78 of 84 validation queries ranked first</td><td class="open"><a href="https://mustafa-elsherif.github.io/nidarae/">Open</a> <a href="https://github.com/Mustafa-elsherif/nidarae">Code</a></td></tr>
+<tr><th scope="row">Loupeleaf</th><td>Why is the typical Ideal-cut diamond cheaper than the typical Fair-cut one?</td><td class="res">Gradient boosting, R² 0.981 on held-out groups of stones</td><td class="open"><a href="https://mustafa-elsherif.github.io/loupeleaf/">Open</a> <a href="https://github.com/Mustafa-elsherif/loupeleaf">Code</a></td></tr>
+<tr><th scope="row">Mazeweft</th><td>How do six search algorithms trade path length against traversal cost?</td><td class="res">A*, Dijkstra, BFS, bidirectional BFS, DFS and greedy, replayed step by step</td><td class="open"><a href="https://mustafa-elsherif.github.io/mazeweft/">Open</a> <a href="https://github.com/Mustafa-elsherif/mazeweft">Code</a></td></tr>
+<tr><th scope="row">Voltquill</th><td>How do 10-bit ADC readings become voltage, current and resistance?</td><td class="res">Browser instrument with Arduino Uno firmware and a simulator</td><td class="open"><a href="https://mustafa-elsherif.github.io/voltquill/">Open</a> <a href="https://github.com/Mustafa-elsherif/voltquill">Code</a></td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section id="research">
+<div class="wrap">
+<div class="sec-head"><h2>Research and team projects</h2></div>
+<div class="rows">
+<div class="row"><div class="when">2026, single author</div><div><strong><a href="https://doi.org/10.5281/zenodo.24616025">A region-tagged set transformer for shared choice decoding across the Brain-Wide Map, and the limits of region-level transfer</a></strong><p>Preprint on Zenodo. Code, trained model and browser demo released with it as Volition.</p></div></div>
+<div class="row"><div class="when">2026, co-author</div><div><strong><a href="https://github.com/BakhoMounir/RL_SEC">Robustness of deep reinforcement learning routing to telemetry poisoning in SDN</a></strong><p>Paper submitted, with a university team and a faculty supervisor. I ran the poisoning experiments: PPO routing agents on an NSFNET-style network, several traffic loads and attack strengths, compared with shortest-path heuristics.</p></div></div>
+<div class="row"><div class="when">2026, team</div><div><strong><a href="https://github.com/omardiab9951/Field-Shift-Adapting-Farms-with-NASA-Data-2026">Field Shift, NASA Space Apps Challenge, winner in Cairo</a></strong><p>Crop-rotation decision support for farmers in the North Nile Delta. My part was the Sentinel-2 and Landsat pipeline on Google Earth Engine.</p></div></div>
+<div class="row"><div class="when">2026, team</div><div><strong><a href="https://github.com/Mohamed-sa3d200/Anti-Money-Laundering-Analytics-and-Detection-Cluster">Anti-money-laundering cluster</a></strong><p>Spark, Kafka and ClickHouse across two machines, with batch ETL and streaming detection on transaction data.</p></div></div>
+<div class="row"><div class="when">2026, team</div><div><strong><a href="https://github.com/kareem-diaa/Password-Strength-Checker">One service, four deployments</a></strong><p>The same service on a virtual machine, in containers, on Kubernetes and as a hybrid, compared with our own measurements. I owned the container stage.</p></div></div>
 </div>
 </div>
 </section>
+
+<section id="skills">
+<div class="wrap">
+<div class="sec-head"><h2>Skills, and where to see them</h2><p>Each line points to projects that use it.</p></div>
+<table class="studies skills">
+<thead><tr><th scope="col">Area</th><th scope="col">What I use</th><th scope="col">Shown in</th></tr></thead>
+<tbody>
+<tr><th scope="row">LLMs and agents</th><td>LangGraph multi-agent pipelines, Google Gemini, tool calling, Pydantic structured outputs, validation gates and guardrails</td><td class="res">AEGIS X, Tenura, Facet, Pharos, Larder, SkyWarden</td></tr>
+<tr><th scope="row">RAG and retrieval</th><td>Assistants grounded in a knowledge base that cite their sources, TF-IDF and embedding retrieval, hybrid lexical and semantic ranking</td><td class="res">SkyWarden, Pharos, Larder, Tenura, Nidarae</td></tr>
+<tr><th scope="row">Hugging Face</th><td>Transformers zero-shot pipelines, multilingual E5 embeddings, mT5-small fine-tuning, datasets from the Hub</td><td class="res">Relayfinch, Nidarae, AEGIS X</td></tr>
+<tr><th scope="row">Deep learning</th><td>PyTorch, set transformers and attention, self-supervised pretraining, YOLOv8 and YOLO11 detection, transfer learning, ONNX export</td><td class="res">Volition, SkyWarden, AEGIS X</td></tr>
+<tr><th scope="row">Machine learning</th><td>scikit-learn, XGBoost, gradient boosting, Random Forest, calibration, SHAP explanations, Isolation Forest</td><td class="res">Tenura, Facet, Pharos, Kerbfolio, Loupeleaf</td></tr>
+<tr><th scope="row">Data science and statistics</th><td>pandas, NumPy, SciPy, statsmodels, bootstrap intervals, Wilcoxon and McNemar tests, splits by time and by group</td><td class="res">Volition, Kerbfolio, Relayfinch, Loupeleaf</td></tr>
+<tr><th scope="row">NLP</th><td>Intent classification, semantic search in English, Kiswahili and Arabic, Arabic right-to-left interfaces</td><td class="res">Relayfinch, Nidarae, AEGIS X, Tenura</td></tr>
+<tr><th scope="row">Forecasting</th><td>Lag and calendar features, seasonal baselines, 30-day outlooks with uncertainty, Elo and Poisson models</td><td class="res">Pharos, Touchline Fold</td></tr>
+<tr><th scope="row">Optimisation and geospatial</th><td>OR-Tools min-cost flow, NetworkX, GeoPandas, H3, OpenStreetMap, Google Earth Engine</td><td class="res">AEGIS X, Field Shift</td></tr>
+<tr><th scope="row">Reinforcement learning</th><td>PPO routing agents and telemetry poisoning experiments</td><td class="res">RL routing paper</td></tr>
+<tr><th scope="row">Big data</th><td>Spark, Kafka, ClickHouse and multi-node Docker clusters, Hadoop and Airflow</td><td class="res">AML cluster, NTI Big Data track</td></tr>
+<tr><th scope="row">Shipping</th><td>FastAPI, React, TypeScript, ONNX Runtime Web, Docker, Kubernetes, GitHub Actions, pytest, Playwright</td><td class="res">Every featured project</td></tr>
+</tbody>
+</table>
+<p class="stack" style="margin-top:22px">Languages: Python, SQL, JavaScript, TypeScript, Java, C++</p>
+</div>
+</section>
+
 <section id="capabilities">
 <div class="wrap">
-<div class="sec-head"><h2>What I do</h2></div>
+<div class="sec-head"><h2>What I can build for you</h2></div>
 <div class="caps">
-<div>
-<h3>LLM systems and agents</h3>
-<p>Intent routing, tool-calling agents, retrieval-augmented generation, and structured outputs that are validated before anything downstream trusts them.</p>
-</div>
-<div>
-<h3>Deep learning</h3>
-<p>Neural networks in PyTorch and TensorFlow, transformer fine-tuning, and training runs set up so the result is reproducible rather than lucky.</p>
-</div>
-<div>
-<h3>Natural language processing</h3>
-<p>Classification, question answering and multilingual work, including fine-tuned mT5 on languages with almost no training data available.</p>
-</div>
-<div>
-<h3>Vision and signal models</h3>
-<p>Image and sensor data, including neural decoding of pre-movement brain signals and Sentinel-2 and Landsat pipelines on Google Earth Engine.</p>
-</div>
-<div>
-<h3>Classical machine learning</h3>
-<p>Classification, regression and time series with splits that do not leak and metrics chosen for the decision being made. scikit-learn, XGBoost, LightGBM.</p>
-</div>
-<div>
-<h3>Big data engineering</h3>
-<p>Spark, PySpark, Databricks, Hadoop, Kafka and Airflow when the data stops fitting on one machine.</p>
-</div>
-<div>
-<h3>Data that can be trusted</h3>
-<p>Cleaning, joining and auditing raw sources with a log of every change, because a model is only as honest as the table under it.</p>
-</div>
-<div>
-<h3>Deployment</h3>
-<p>Docker, Kubernetes, cloud VMs and Streamlit, so the model ends up somewhere people can open instead of in a notebook.</p>
-</div>
+<div><h3>Agents and LLM systems</h3><p>Multi-agent pipelines with LangGraph, retrieval-grounded assistants, and structured outputs checked before anything downstream trusts them.</p></div>
+<div><h3>Computer vision</h3><p>Detection models fine-tuned on your images and exported to ONNX, so they run on a server or straight in the browser.</p></div>
+<div><h3>Prediction and forecasting</h3><p>Classification, regression and demand forecasts with honest baselines, explained with SHAP so people can act on them.</p></div>
+<div><h3>Deep learning research</h3><p>PyTorch models with reproducible training, confidence intervals and a written account of what did not work.</p></div>
+<div><h3>Data engineering</h3><p>Cleaning and auditing raw sources, plus Spark, Kafka and Airflow when the data stops fitting on one machine.</p></div>
+<div><h3>Shipping it</h3><p>FastAPI services, React and static dashboards, Docker, Kubernetes and CI, so the model ends up somewhere people can open.</p></div>
 </div>
 </div>
 </section>
+
 <section id="background">
 <div class="wrap">
 <div class="sec-head"><h2>Background</h2></div>
-<div class="bg-list">
-<div class="bg-row">
-<div class="bg-when">2025 &ndash; present</div>
-<div><strong>Data Science &amp; AI Intern — EALB Bank</strong>
-<p>Credit scoring and risk models on financial data, and the dashboards senior management reads them in.</p></div>
-</div>
-<div class="bg-row">
-<div class="bg-when">2026</div>
-<div><strong>Winner — NASA Space Apps Challenge</strong>
-<p>Crop-rotation decision support for Egyptian farmland built on NASA Earth observation data. My part was the Sentinel-2 and Landsat pipeline, processed on Google Earth Engine.</p></div>
-</div>
-<div class="bg-row">
-<div class="bg-when">2026</div>
-<div><strong>Co-author — research on reinforcement learning routing security</strong>
-<p>Robustness of deep reinforcement learning routing to telemetry poisoning in software-defined networks. Ten PPO agents, four threat models, an audit of thirteen prior works.</p></div>
-</div>
-<div class="bg-row">
-<div class="bg-when">Ongoing</div>
-<div><strong>Research — neural decoding and federated learning</strong>
-<p>Decoding pre-movement intent from brain signals, and federated learning for intrusion detection across IoT devices that never share their raw data.</p></div>
-</div>
-<div class="bg-row">
-<div class="bg-when">2024 &ndash; 2026</div>
-<div><strong>National Telecommunication Institute</strong>
-<p>Big Data intern, graduate of the AI Ambassador Program, and the NTI &times; Huawei Egyptian Talent Academy Big Data track.</p></div>
-</div>
-<div class="bg-row">
-<div class="bg-when">2024 &ndash; 2027</div>
-<div><strong>B.Tech, Data Science &amp; AI — ElSewedy University of Technology</strong>
-<p>Dual-degree partnership with Amity University Dubai.</p></div>
-</div>
-<div class="bg-row">
-<div class="bg-when">Certified</div>
-<div><strong>DeepLearning.AI &amp; Stanford · AWS · UC Irvine · Anthropic · Huawei</strong>
-<p>Supervised Machine Learning; Unsupervised Learning, Recommenders and Reinforcement Learning; AI For Everyone; IT and AWS Cloud; IoT and Embedded Systems; Claude 101; NTI Big Data V5.5. In progress: IBM Data Science Professional Certificate and the NLP Specialization.</p></div>
-</div>
+<div class="rows">
+<div class="row"><div class="when">2024 to 2028</div><div><strong>B.Tech, Data Science &amp; AI, ElSewedy University of Technology</strong><p>Computer Engineering Technology, Data Science &amp; AI track, Cairo. Degree awarded by Amity University. Third year, expected 2028.</p></div></div>
+<div class="row"><div class="when">2026</div><div><strong>AI Summit Hackathon, Agentic AI track</strong><p>AEGIS X with a five-person team at the Arab Open University, final round in December.</p></div></div>
+<div class="row"><div class="when">2026</div><div><strong>NASA Space Apps Challenge, winner in Cairo</strong><p>With the Field Shift team.</p></div></div>
+<div class="row"><div class="when">2025</div><div><strong>Data Science &amp; AI Intern, Egyptian Arab Land Bank</strong><p>Cleaned and analysed financial data and built credit scoring and risk models with dashboards for management.</p></div></div>
+<div class="row"><div class="when">Ongoing</div><div><strong>National Telecommunication Institute</strong><p>Big Data track and the AI Ambassador Program.</p></div></div>
+<div class="row"><div class="when">Certificates</div><div><strong>DeepLearning.AI and Stanford, AWS, UC Irvine, NTI and Huawei</strong><p>Supervised Machine Learning; Unsupervised Learning, Recommenders and Reinforcement Learning; AI For Everyone; Introduction to IT and AWS Cloud; IoT and Embedded Systems; Big Data V5.5; AI Ambassador Program.</p></div></div>
 </div>
 </div>
 </section>
+
 <section class="contact" id="contact">
 <div class="wrap">
 <div class="sec-head"><h2>Working together</h2></div>
-<p>Tell me what you want the system to do and what data exists today. I will tell you honestly whether it can be built, what it would take, and what you would get back.</p>
+<p>I take freelance projects and I am looking for research internships and graduate programs. Tell me what you want the system to do and what data you have today, and I will tell you plainly whether it can be built and what you would get back.</p>
 <a class="mail" href="mailto:mustafaelsherif99@gmail.com">mustafaelsherif99@gmail.com</a>
 <div class="links">
 <a class="btn" href="https://github.com/Mustafa-elsherif">GitHub</a>
 <a class="btn" href="https://www.linkedin.com/in/mustafa-elsherif-77b74729a">LinkedIn</a>
+<a class="btn" href="https://doi.org/10.5281/zenodo.24616025">Preprint</a>
 </div>
 </div>
 </section>
 </main>
-<footer><div class="wrap">Cairo, Egypt · Available for freelance work and research collaboration</div></footer>
+<footer><div class="wrap">Cairo, Egypt. Available for freelance work and research collaboration.</div></footer>
 </body>
 </html>

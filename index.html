@@ -13,7 +13,7 @@
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0a1f44">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; media-src 'self'; font-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; media-src 'self'; font-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src https://aegis-x-juk8.onrender.com https://chronoseed-app.onrender.com https://axiomyn-demo.onrender.com https://strataforge-demo.onrender.com">
 <link rel="canonical" href="https://mustafa-elsherif.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a1f44'/%3E%3Cpath d='M7 24V8h3.6L16 17.2 21.4 8H25v16h-3.6v-9.4L17 22h-2l-4.4-7.4V24z' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
@@ -543,6 +543,16 @@ html{scroll-padding-top:110px}
     }
   });
   if (!still && !slow) pictures.then(() => { for (const v of document.querySelectorAll("video")) watch.observe(v); });
+  // Four demonstrations run on servers that sleep. Each is woken as its project comes near, so that it is up when opened.
+  const woken = new Set(), wake = new IntersectionObserver((all) => {
+    for (const { target: a, isIntersecting: near } of all) {
+      if (!near) continue;
+      wake.unobserve(a);
+      const host = new URL(a.href).origin;
+      if (!woken.has(host)) { woken.add(host); fetch(host + "/", { mode: "no-cors", credentials: "omit", cache: "no-store" }).catch(() => {}); }
+    }
+  }, { rootMargin: "150% 0px" });
+  if (!line.saveData) up.then(() => { for (const a of document.querySelectorAll('a[href*=".onrender.com"]')) wake.observe(a); });
   const rows = [...document.querySelectorAll(".list tbody tr")], buttons = [...document.querySelectorAll(".sift button")];
   const box = document.querySelector(".sift input"), status = document.querySelector(".sift p");
   let kind = "";

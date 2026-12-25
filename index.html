@@ -118,7 +118,7 @@ footer .in>p{border-top:1px solid #ffffff33;padding-top:20px}
 .marks ul{grid-template-columns:1fr 1fr}
 .top,.contact .in{grid-template-columns:1fr}
 .case{display:block}.case header{display:block;margin-bottom:20px}.case header p{margin-top:8px}
-.shot{display:block;margin-bottom:24px;position:static}
+.shot{display:block;margin-bottom:24px}
 .fields{grid-template-columns:1fr 1fr}
 .list thead{display:none}
 .list tr{display:grid;grid-template-columns:1fr auto;padding:15px 0;border-bottom:1px solid var(--line)}
@@ -500,10 +500,17 @@ html{scroll-padding-top:110px}
   const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
   // The rest of the pictures come one after another once the page is up, so that none is waited for while scrolling.
   const line = navigator.connection || {}, slow = line.saveData || /2g/.test(line.effectiveType || "");
-  addEventListener("load", async () => {
-    if (line.saveData) return;
-    for (const i of document.querySelectorAll('img[loading="lazy"]')) { i.loading = "eager"; await i.decode().catch(() => {}); }
-  });
+  const rest = [...document.querySelectorAll('img[loading="lazy"]')];
+  const fetchNext = async () => {
+    for (let i; (i = rest.shift()); ) await new Promise((next) => {
+      i.addEventListener("load", next, { once: true });
+      i.addEventListener("error", next, { once: true });
+      i.loading = "eager";
+      if (i.complete && i.naturalWidth) next();
+    });
+  };
+  const up = new Promise((go) => (document.readyState === "complete" ? go() : addEventListener("load", go, { once: true })));
+  const pictures = up.then(() => (line.saveData ? 0 : Promise.all([0, 1, 2, 3, 4].map(fetchNext))));
   // Footage lies over its picture and is shown only when it can play.
   const watch = new IntersectionObserver((all) => {
     for (const { target: v, isIntersecting: seen } of all) {
@@ -512,7 +519,7 @@ html{scroll-padding-top:110px}
       v.play().catch(() => {});
     }
   });
-  if (!still && !slow) for (const v of document.querySelectorAll("video")) watch.observe(v);
+  if (!still && !slow) pictures.then(() => { for (const v of document.querySelectorAll("video")) watch.observe(v); });
   const rows = [...document.querySelectorAll(".list tbody tr")], buttons = [...document.querySelectorAll(".sift button")];
   const box = document.querySelector(".sift input"), status = document.querySelector(".sift p");
   let kind = "";

@@ -4,7 +4,7 @@
 
 **[mustafa-elsherif.github.io](https://mustafa-elsherif.github.io)**
 
-Professional portfolio of Mustafa Nabil Abdelraheem, AI and Machine Learning Engineer. It presents services, fourteen selected projects as short case studies, fourteen MCP servers with their tools, eight notable projects, a searchable index of the others, expertise, research and experience.
+Professional portfolio of Mustafa Nabil Abdelraheem, AI and Machine Learning Engineer. It opens with the sixteen strongest projects as short case studies, strongest first, then nine notable ones, fourteen MCP servers with their tools, services, a searchable index of the other projects, research, expertise and experience.
 
 ## Implementation
 

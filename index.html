@@ -167,18 +167,18 @@ html{scroll-padding-top:110px}
 </header>
 <main>
 <section id="work"><div class="in">
-<div class="top"><h2>Selected work</h2><p>Twelve projects chosen from 64 for engineering depth, verification, measured results and public availability. Each is presented with its limitations.</p></div>
+<div class="top"><h2>Selected work</h2><p>Fourteen projects chosen from 64 for engineering depth, verification, measured results and public availability. Each is presented with its limitations.</p></div>
 <article class="case" id="splicairn">
 <header><h3>Splicairn</h3><p>Persistent project memory for AI coding agents</p></header>
-<a class="shot" href="https://mustafa-elsherif.github.io/splicairn/" tabindex="-1" aria-hidden="true"><img src="media/splicairn.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Splicairn: the workspace with the next action, project memory and review queue"></a>
+<a class="shot" href="https://mustafa-elsherif.github.io/splicairn/demo/" tabindex="-1" aria-hidden="true"><img src="media/splicairn.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Splicairn: the workspace with the next action, project memory and review queue"></a>
 <div class="text">
 <h4>Problem</h4><p>AI coding agents begin each session without knowledge of earlier decisions, rules and unfinished work.</p>
 <h4>Approach</h4><p>A local memory engine records decisions, rules and tasks with their sources, and supplies each new session with the relevant part. It connects through hooks and the Model Context Protocol, holds every suggestion for human approval, and is distributed on PyPI with installers for Windows, macOS and Linux.</p>
 <h4>Results</h4>
 <dl><div><dt>67.6%</dt><dd>fewer context tokens than standard retrieval, with every mandatory rule retained (42 of 42)</dd></div><div><dt>0.833</dt><dd>recall at five, against 0.381 for keyword search, in a preregistered evaluation</dd></div><div><dt>210</dt><dd>automated tests</dd></div></dl>
 <h4>Limitations</h4><p>The evaluation covers 42 questions over three open-source projects with constructed histories.</p>
-<h4>Technology</h4><p>Python, SQLite, dense and lexical retrieval, MCP, tree-sitter</p>
-<p class="go"><a class="button" href="https://mustafa-elsherif.github.io/splicairn/">View project</a><a href="https://github.com/Mustafa-elsherif/splicairn">Source code</a></p>
+<h4>Technology</h4><p>Python (pip install splicairn), SQLite, dense and lexical retrieval, MCP, tree-sitter</p>
+<p class="go"><a class="button" href="https://mustafa-elsherif.github.io/splicairn/demo/">View project</a><a href="https://github.com/Mustafa-elsherif/splicairn">Source code</a></p>
 </div>
 </article>
 <article class="case" id="aegis-x">
@@ -192,6 +192,19 @@ html{scroll-padding-top:110px}
 <h4>Limitations</h4><p>In one rural case the final checkpoint returned the plan with two unresolved items.</p>
 <h4>Technology</h4><p>LangGraph, Gemini, YOLO11, OR-Tools, FastAPI, React, Docker</p>
 <p class="go"><a class="button" href="https://aegis-x-juk8.onrender.com">View project</a><a href="https://github.com/Mustafa-elsherif/aegis-x">Source code</a></p>
+</div>
+</article>
+<article class="case" id="chronoseed">
+<header><h3>ChronoSeed</h3><p>Portable, time-aware memory for AI</p></header>
+<a class="shot" href="https://chronoseed-app.onrender.com/" tabindex="-1" aria-hidden="true"><img src="media/chronoseed.webp" width="1440" height="900" loading="lazy" decoding="async" alt="ChronoSeed: facts with the dates in which they held, and the ones they replaced"></a>
+<div class="text">
+<h4>Problem</h4><p>Assistants store what a person said, not when it was true, and that memory stays locked inside one product.</p>
+<h4>Approach</h4><p>Statements become facts with a period of validity. A new fact closes the earlier one and keeps it as history, and what was unimportant fades. The result is one encrypted file that its owner carries between assistants, through a command-line tool, an MCP server and a web application that works offline.</p>
+<h4>Results</h4>
+<dl><div><dt>13 / 14</dt><dd>reworded questions found the right memory among the first three</dd></div><div><dt>AES-256</dt><dd>encryption of the whole memory, opened in Python and in the browser</dd></div><div><dt>42</dt><dd>automated tests, including tampered files and wrong passwords</dd></div></dl>
+<h4>Limitations</h4><p>Measured on small fictional datasets. It has not had an independent security audit.</p>
+<h4>Technology</h4><p>Python, SQLite, ONNX Runtime, natural language inference, MCP, WebCrypto, PWA</p>
+<p class="go"><a class="button" href="https://chronoseed-app.onrender.com/">View project</a><a href="https://github.com/Mustafa-elsherif/chronoseed">Source code</a></p>
 </div>
 </article>
 <article class="case" id="volition">
@@ -272,6 +285,19 @@ html{scroll-padding-top:110px}
 <p class="go"><a class="button" href="https://mustafa-elsherif.github.io/rass-gpu/">View project</a><a href="https://github.com/Mustafa-elsherif/rass-gpu">Source code</a></p>
 </div>
 </article>
+<article class="case" id="strataforge">
+<header><h3>StrataForge</h3><p>Discovery of lower-carbon concrete</p></header>
+<a class="shot" href="https://strataforge-demo.onrender.com" tabindex="-1" aria-hidden="true"><img src="media/strataforge.webp" width="1440" height="900" loading="lazy" decoding="async" alt="StrataForge: the candidate explorer, with carbon against strength and the best trade-offs"></a>
+<div class="text">
+<h4>Problem</h4><p>Cement accounts for a large share of industrial carbon emissions, and each new mixture takes weeks to cure and test.</p>
+<h4>Approach</h4><p>An ensemble predicts strength with an interval, and a bounded search returns the mixtures that cannot be improved in cost, carbon or strength without a loss in another. Mixtures unlike anything measured are rejected.</p>
+<h4>Results</h4>
+<dl><div><dt>3.99 MPa</dt><dd>mean error on 192 tests of recipes never seen, against 7.74 for a linear model</dd></div><div><dt>1,030</dt><dd>laboratory tests, split so that no recipe appears on both sides</dd></div></dl>
+<h4>Limitations</h4><p>Candidates are proposals for the laboratory and carry no approval for construction.</p>
+<h4>Technology</h4><p>scikit-learn, multi-objective search, uncertainty estimation, FastAPI, Docker</p>
+<p class="go"><a class="button" href="https://strataforge-demo.onrender.com">View project</a><a href="https://github.com/Mustafa-elsherif/strataforge">Source code</a></p>
+</div>
+</article>
 <article class="case" id="siga">
 <header><h3>Siga</h3><p>Self-play reinforcement learning with exactly solved endgames</p></header>
 <a class="shot" href="https://mustafa-elsherif.github.io/siga-zero/?lang=en" tabindex="-1" aria-hidden="true"><video muted loop playsinline preload="none" width="1440" height="900" poster="media/siga.webp" data-src="media/siga.mp4" aria-label="Siga: a game in progress against the learned player"></video></a>
@@ -329,7 +355,6 @@ html{scroll-padding-top:110px}
 <section class="pale" id="notable"><div class="in">
 <div class="top"><h2>Notable projects</h2><p>Further work in materials science, industrial safety, health, language, security and accessibility.</p></div>
 <div class="notes">
-<article class="note"><a class="pic" href="https://strataforge-demo.onrender.com" tabindex="-1" aria-hidden="true"><img src="media/strataforge.webp" width="960" height="600" loading="lazy" decoding="async" alt=""></a><h3>StrataForge</h3><p class="sub">Lower-carbon concrete design</p><p>Predicts strength with a mean error of 3.99 MPa on unseen recipes, then searches thousands of mixtures for the best balance of cost, carbon and strength.</p><p class="go"><a href="https://strataforge-demo.onrender.com">View project<span class="sr">: StrataForge</span></a><a href="https://github.com/Mustafa-elsherif/strataforge">Source code<span class="sr"> of StrataForge</span></a></p></article>
 <article class="note"><a class="pic" href="https://axiomyn-demo.onrender.com" tabindex="-1" aria-hidden="true"><img src="media/axiomyn.webp" width="960" height="600" loading="lazy" decoding="async" alt=""></a><h3>Axiomyn</h3><p class="sub">Verified decision support for industry</p><p>A model proposes and formally verified safety rules review. All 128 rule combinations are checked, and an SMT solver proves the invariants.</p><p class="go"><a href="https://axiomyn-demo.onrender.com">View project<span class="sr">: Axiomyn</span></a><a href="https://github.com/Mustafa-elsherif/axiomyn">Source code<span class="sr"> of Axiomyn</span></a></p></article>
 <article class="note"><a class="pic" href="https://mustafa-elsherif.github.io/nidarae/" tabindex="-1" aria-hidden="true"><img src="media/nidarae.webp" width="960" height="600" loading="lazy" decoding="async" alt=""></a><h3>Nidarae</h3><p class="sub">Multilingual maternal health retrieval</p><p>Cited answers in English, Kiswahili and Arabic. The intended topic ranked first for 140 of 156 new questions, against 98 for keyword search.</p><p class="go"><a href="https://mustafa-elsherif.github.io/nidarae/">View project<span class="sr">: Nidarae</span></a><a href="https://github.com/Mustafa-elsherif/nidarae">Source code<span class="sr"> of Nidarae</span></a></p></article>
 <article class="note"><a class="pic" href="https://mustafa-elsherif.github.io/isnad/" tabindex="-1" aria-hidden="true"><img src="media/isnad.webp" width="960" height="600" loading="lazy" decoding="async" alt=""></a><h3>Isnad</h3><p class="sub">Cited retrieval over historical Arabic texts</p><p>Verbatim passages from 904,000 words, cited by volume and page. The first passage answers 52% of unseen questions, against 36% for a general ranker.</p><p class="go"><a href="https://mustafa-elsherif.github.io/isnad/">View project<span class="sr">: Isnad</span></a><a href="https://github.com/Mustafa-elsherif/isnad">Source code<span class="sr"> of Isnad</span></a></p></article>
@@ -342,13 +367,12 @@ html{scroll-padding-top:110px}
 </div></section>
 
 <section id="projects"><div class="in">
-<div class="top"><h2>Additional projects</h2><p>39 more, searchable and grouped by discipline, each with its source code.</p></div>
+<div class="top"><h2>Additional projects</h2><p>38 more, searchable and grouped by discipline, each with its source code.</p></div>
 <div class="sift" role="group" aria-label="Filter by discipline"><button type="button" aria-pressed="true" data-k="">All</button><button type="button" aria-pressed="false" data-k="agents">AI agents</button><button type="button" aria-pressed="false" data-k="language">Language</button><button type="button" aria-pressed="false" data-k="vision">Vision</button><button type="button" aria-pressed="false" data-k="prediction">Prediction and decisions</button><button type="button" aria-pressed="false" data-k="systems">Systems and tools</button><label><span class="sr">Search projects</span><input type="search" placeholder="Search projects" autocomplete="off"></label><p role="status"></p></div>
 <table class="list"><thead><tr><th scope="col">Project</th><th scope="col">Purpose</th><th scope="col">Result</th><th scope="col" class="l">Links</th></tr></thead><tbody>
 <tr data-kind="security systems"><th scope="row">Sahaba</th><td>Keep-alive policies for serverless platforms</td><td>12.5 billion calls replayed under three policies</td><td class="l"><a href="https://mustafa-elsherif.github.io/sahaba-cloud/">View<span class="sr"> Sahaba</span></a><a href="https://github.com/Mustafa-elsherif/sahaba-cloud">Code<span class="sr"> of Sahaba</span></a></td></tr>
 <tr data-kind="agents systems"><th scope="row">TraceHarbor</th><td>Read-only incident review for AI assistants</td><td>Bounded access to logs through an MCP server</td><td class="l"><a href="https://mustafa-elsherif.github.io/TraceHarbor/">View<span class="sr"> TraceHarbor</span></a><a href="https://github.com/Mustafa-elsherif/TraceHarbor">Code<span class="sr"> of TraceHarbor</span></a></td></tr>
 <tr data-kind="agents prediction"><th scope="row">Misr MCP</th><td>Rooftop solar estimates as tools for AI agents</td><td>Five tools validated step by step against pvlib</td><td class="l"><a href="https://mustafa-elsherif.github.io/misr-mcp/">View<span class="sr"> Misr MCP</span></a><a href="https://github.com/Mustafa-elsherif/misr-mcp">Code<span class="sr"> of Misr MCP</span></a></td></tr>
-<tr data-kind="agents"><th scope="row">ChronoSeed</th><td>Time-aware memory for AI assistants</td><td>Portable, in a single encrypted file</td><td class="l"><a href="https://github.com/Mustafa-elsherif/chronoseed">Code<span class="sr"> of ChronoSeed</span></a></td></tr>
 <tr data-kind="language"><th scope="row">Nawah</th><td>Arabic language model built from scratch</td><td>3.4 million parameters, running in the browser</td><td class="l"><a href="https://mustafa-elsherif.github.io/nawah-llm/">View<span class="sr"> Nawah</span></a><a href="https://github.com/Mustafa-elsherif/nawah-llm">Code<span class="sr"> of Nawah</span></a></td></tr>
 <tr data-kind="language"><th scope="row">Relayfinch</th><td>Routing of customer messages to the right team</td><td>Macro F1 of 0.950 with a 33 KB network</td><td class="l"><a href="https://mustafa-elsherif.github.io/relayfinch/">View<span class="sr"> Relayfinch</span></a><a href="https://github.com/Mustafa-elsherif/relayfinch">Code<span class="sr"> of Relayfinch</span></a></td></tr>
 <tr data-kind="language"><th scope="row">CivicWeft</th><td>Questions over public indicators in Arabic and English</td><td>Every figure returned with its source and year</td><td class="l"><a href="https://mustafa-elsherif.github.io/CivicWeft/">View<span class="sr"> CivicWeft</span></a><a href="https://github.com/Mustafa-elsherif/CivicWeft">Code<span class="sr"> of CivicWeft</span></a></td></tr>

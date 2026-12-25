@@ -4,7 +4,7 @@
 
 **[mustafa-elsherif.github.io](https://mustafa-elsherif.github.io)**
 
-Professional portfolio of Mustafa Nabil Abdelraheem, AI and Machine Learning Engineer. It presents twelve selected projects as short case studies (problem, approach, results, limitations), nine notable ones, a searchable index of the others, research, expertise and experience.
+Professional portfolio of Mustafa Nabil Abdelraheem, AI and Machine Learning Engineer. It presents fourteen selected projects as short case studies (problem, approach, results, limitations), eight notable ones, a searchable index of the others, research, expertise and experience.
 
 ## Implementation
 

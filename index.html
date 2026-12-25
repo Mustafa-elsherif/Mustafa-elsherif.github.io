@@ -201,7 +201,7 @@ html{scroll-padding-top:110px}
 <h4>Problem</h4><p>Assistants store what a person said, not when it was true, and that memory stays locked inside one product.</p>
 <h4>Approach</h4><p>Statements become facts with a period of validity. A new fact closes the earlier one and keeps it as history, and what was unimportant fades. The result is one encrypted file that its owner carries between assistants, through a command-line tool, an MCP server and a web application that works offline.</p>
 <h4>Results</h4>
-<dl><div><dt>13 / 14</dt><dd>reworded questions found the right memory among the first three</dd></div><div><dt>AES-256</dt><dd>encryption of the whole memory, opened in Python and in the browser</dd></div><div><dt>42</dt><dd>automated tests, including tampered files and wrong passwords</dd></div></dl>
+<dl><div><dt>13 / 14</dt><dd>reworded questions found the right memory with the optional language model, against 1 with word matching alone</dd></div><div><dt>AES-256</dt><dd>encryption of the whole memory, opened in Python and in the browser</dd></div><div><dt>42</dt><dd>automated tests, including tampered files and wrong passwords</dd></div></dl>
 <h4>Limitations</h4><p>Measured on small fictional datasets. It has not had an independent security audit.</p>
 <h4>Technology</h4><p>Python (pip install chronoseed), SQLite, ONNX Runtime, natural language inference, MCP, WebCrypto, PWA</p>
 <p class="go"><a class="button" href="https://chronoseed-app.onrender.com/">View project</a><a href="https://github.com/Mustafa-elsherif/chronoseed">Source code</a></p>
